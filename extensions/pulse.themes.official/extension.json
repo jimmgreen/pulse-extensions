@@ -1,0 +1,53 @@
+{
+ "formatVersion": 1,
+ "id": "pulse.themes.official",
+ "publisher": "86f9a10e981d16ac677eb11b9c45e82bf38a7e00c0d3d271e84ef9e0d7a4762b",
+ "name": {
+  "zh": "Pulse 官方主题合集",
+  "en": "Pulse Official Theme Collection"
+ },
+ "summary": {
+  "zh": "包含晨雾、青灰、燕麦、夜灯、夜潮五款官方主题、配套布局与图标，以及独立的线性图标。",
+  "en": "Five official Pulse themes with matching layouts and icons, plus the standalone Line icons."
+ },
+ "description": {
+  "zh": "一次安装五套配色、配套布局和图标。保留原独立包的历史下载；需要 Pulse 1.0.64 或更新版本。",
+  "en": "Install five color schemes, accompanying layouts and icons together. Standalone release archives remain available. Requires Pulse 1.0.64 or newer."
+ },
+ "category": "tools",
+ "icon": {
+  "glyph": "image",
+  "color": "#4A63D8"
+ },
+ "license": "Apache-2.0",
+ "source": "https://github.com/jimmgreen/pulse-extensions/tree/main/sources/themes/pulse.themes.official",
+ "tags": [
+  "themes",
+  "icons",
+  "layouts"
+ ],
+ "versions": [
+  {
+   "version": "1.0.0",
+   "released": "2026-12-03",
+   "minPulse": "1.0.64",
+   "sdkPreview": 3,
+   "manifestSha256": "fc256eb4dfc55771a692e46ec112dac67eeba689d8a7a23f74433f93603f842d",
+   "resources": [],
+   "package": {
+    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.themes.official-1.0.0/pulse.themes.official-1.0.0.pulse-ext",
+    "size": 10452,
+    "sha256": "33e04974bd762154079bb161b26e929f5ad5ee6f566bf67e1a6874a7c45e60c7"
+   },
+   "signature": {
+    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.themes.official-1.0.0/pulse.themes.official-1.0.0.pulse-ext.sig.json",
+    "size": 936,
+    "sha256": "ce46aadaeb1cd2946b53b29cfe7d483c406a484b05c049986f33efd8ed4fd396"
+   },
+   "notes": {
+    "zh": "一次安装五套配色、配套布局和图标。保留原独立包的历史下载；需要 Pulse 1.0.64 或更新版本。",
+    "en": "Install five color schemes, accompanying layouts and icons together. Standalone release archives remain available. Requires Pulse 1.0.64 or newer."
+   }
+  }
+ ]
+}
