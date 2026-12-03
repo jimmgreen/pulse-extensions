@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pulse_sign  # noqa: E402
+import visual_package  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG_REPO = 'jimmgreen/pulse-extensions'
@@ -210,29 +211,40 @@ def check_download(extension, release, publishers):
         names = archive.namelist()
         if 'manifest.json' not in names or 'package.json' not in names:
             fail(where, 'package lacks manifest.json or package.json')
+        if not 0 < archive.getinfo('manifest.json').file_size <= 65536:
+            fail(where, 'manifest size out of range')
         manifest_bytes = archive.read('manifest.json')
         manifest = json.loads(manifest_bytes.decode('utf-8'))
         native = manifest.get('native') or {}
-        expected = {'manifest.json', 'package.json', native.get('library')} | {f['path'] for f in native.get('files', [])}
-        if set(names) != expected:
-            fail(where, 'package members do not match the manifest declaration')
-        for name in expected - {'manifest.json', 'package.json'}:
-            declared = native['sha256'] if name == native.get('library') else next(
-                f['sha256'] for f in native['files'] if f['path'] == name)
-            if hashlib.sha256(archive.read(name)).hexdigest() != declared:
-                fail(where, '%s does not match its manifest hash' % name)
-        library = archive.read(native['library']) if native.get('library') else b''
+        if 'native' not in manifest:
+            if not publishers[extension['publisher']].get('official'):
+                fail(where, 'declarative visual publishing is currently limited to the official publisher')
+            try:
+                visual_package.verify(archive, manifest_bytes)
+            except (ValueError, KeyError, TypeError, visual_package.ET.ParseError, zipfile.BadZipFile) as error:
+                fail(where, 'invalid visual package: %s' % error)
+        else:
+            expected = {'manifest.json', 'package.json', native.get('library')} | {f['path'] for f in native.get('files', [])}
+            if set(names) != expected:
+                fail(where, 'package members do not match the manifest declaration')
+            for name in expected - {'manifest.json', 'package.json'}:
+                declared = native['sha256'] if name == native.get('library') else next(
+                    f['sha256'] for f in native['files'] if f['path'] == name)
+                if hashlib.sha256(archive.read(name)).hexdigest() != declared:
+                    fail(where, '%s does not match its manifest hash' % name)
+            library = archive.read(native['library']) if native.get('library') else b''
     if manifest.get('id') != extension['id']:
         fail(where, 'manifest id %r differs from the catalog id' % manifest.get('id'))
     if sorted(manifest.get('resources', [])) != sorted(release['resources']):
         fail(where, 'catalog resources differ from the manifest resources')
     if hashlib.sha256(manifest_bytes).hexdigest() != release['manifestSha256']:
         fail(where, 'manifestSha256 does not match the packaged manifest')
-    if len(library) < 0x40 or library[:2] != b'MZ':
-        fail(where, 'entry library is not a PE image')
-    pe = int.from_bytes(library[0x3c:0x40], 'little')
-    if library[pe:pe + 4] != b'PE\0\0' or int.from_bytes(library[pe + 4:pe + 6], 'little') != 0x8664:
-        fail(where, 'entry library must be x64')
+    if 'native' in manifest:
+        if len(library) < 0x40 or library[:2] != b'MZ':
+            fail(where, 'entry library is not a PE image')
+        pe = int.from_bytes(library[0x3c:0x40], 'little')
+        if library[pe:pe + 4] != b'PE\0\0' or int.from_bytes(library[pe + 4:pe + 6], 'little') != 0x8664:
+            fail(where, 'entry library must be x64')
     public = pulse_sign.hex_bytes(publishers[extension['publisher']]['publicKey'])
     try:
         pulse_sign.verify(pulse_sign.MANIFEST_PREFIX, manifest_bytes, json.loads(signature.decode('utf-8')), public)

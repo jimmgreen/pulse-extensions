@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "id": "pulse.theme.oat",
+  "publisher": "86f9a10e981d16ac677eb11b9c45e82bf38a7e00c0d3d271e84ef9e0d7a4762b",
+  "name": {
+    "zh": "燕麦",
+    "en": "Oat"
+  },
+  "summary": {
+    "zh": "暖米色配色，附带侧栏通顶、一行标题栏的布局",
+    "en": "A warm beige palette with a full-height sidebar and a one-row title bar"
+  },
+  "description": {
+    "zh": "暖米色配色，附带侧栏通顶、一行标题栏的布局",
+    "en": "A warm beige palette with a full-height sidebar and a one-row title bar"
+  },
+  "category": "tools",
+  "icon": {
+    "glyph": "image",
+    "color": "#B4562E"
+  },
+  "license": "Apache-2.0",
+  "source": "https://github.com/jimmgreen/pulse-extensions/tree/main/sources/themes/pulse.theme.oat",
+  "tags": [
+    "theme"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-03",
+      "minPulse": "1.0.63",
+      "sdkPreview": 3,
+      "manifestSha256": "d7c708981e695467a1785ae289013398e340c4ba857d51f3cd5ffc40b709b901",
+      "resources": [],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.theme.oat-1.0.0/pulse.theme.oat-1.0.0.pulse-ext",
+        "size": 3125,
+        "sha256": "8094d4f20a4682b75849c9afaab8080e3d930444ec22ab271704bd5b0aa33b68"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.theme.oat-1.0.0/pulse.theme.oat-1.0.0.pulse-ext.sig.json",
+        "size": 936,
+        "sha256": "be32b911f4ed90f1508cbb75451f16c4b3aceb773da5b35199ec8672d4f9fbf0"
+      },
+      "notes": {
+        "zh": "暖米色配色，附带侧栏通顶、一行标题栏的布局",
+        "en": "A warm beige palette with a full-height sidebar and a one-row title bar"
+      }
+    }
+  ]
+}
