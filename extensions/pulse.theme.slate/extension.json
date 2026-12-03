@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "id": "pulse.theme.slate",
+  "publisher": "86f9a10e981d16ac677eb11b9c45e82bf38a7e00c0d3d271e84ef9e0d7a4762b",
+  "name": {
+    "zh": "青灰",
+    "en": "Slate"
+  },
+  "summary": {
+    "zh": "安静的青灰配色，靛蓝强调色，附带一套紧凑布局",
+    "en": "A quiet slate palette with an indigo accent and a compact layout"
+  },
+  "description": {
+    "zh": "安静的青灰配色，靛蓝强调色，附带一套紧凑布局",
+    "en": "A quiet slate palette with an indigo accent and a compact layout"
+  },
+  "category": "tools",
+  "icon": {
+    "glyph": "image",
+    "color": "#4A63D8"
+  },
+  "license": "Apache-2.0",
+  "source": "https://github.com/jimmgreen/pulse-extensions/tree/main/sources/themes/pulse.theme.slate",
+  "tags": [
+    "theme"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-03",
+      "minPulse": "1.0.63",
+      "sdkPreview": 3,
+      "manifestSha256": "2da4cee65b04a15af96e53debbd251065fbb784e041f1a447f9797e93eb647e7",
+      "resources": [],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.theme.slate-1.0.0/pulse.theme.slate-1.0.0.pulse-ext",
+        "size": 2940,
+        "sha256": "31f4ee8814d72d77af1c6bff33bde6867cc78e44f7e6173463a9e0d54c719306"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.theme.slate-1.0.0/pulse.theme.slate-1.0.0.pulse-ext.sig.json",
+        "size": 936,
+        "sha256": "c055c523d32fdceca6be2202c042101a0ae1d558379f85db8f416e59cf41ef46"
+      },
+      "notes": {
+        "zh": "安静的青灰配色，靛蓝强调色，附带一套紧凑布局",
+        "en": "A quiet slate palette with an indigo accent and a compact layout"
+      }
+    }
+  ]
+}

@@ -67,3 +67,14 @@ python tools/pulse_sign.py sign-manifest out/manifest.json --private-key %LOCALA
 维护者会检查：源码或构建说明可获取；行为与说明一致；不上传用户数据；写入文件通过 Pulse 的确认与暂存流程；许可证与第三方声明齐全。合并后维护者发布新的签名目录，Pulse 在下次检查时看到新版本。
 
 Maintainers check that the source or build instructions are available, behavior matches the description, no user data is uploaded, file writes go through Pulse's confirmation and staging, and licenses are included. After merge the maintainer publishes a newly signed catalog.
+
+## Official visual packages (declarative, no DLL)
+
+Official theme, layout and icon-theme packs declare no resources and contain no executable code.
+Use the compatible host SDK's `pulse_ext.py --pulse <host> pack <manifest> --output <file>`
+so all referenced icons are included. Manifest-only packages use local format 1; packages with icons
+use format 3 with the SDK-generated, sorted path/SHA-256 list. The catalog currently accepts only
+static path-based SVGs under `icons/` for this profile (not wallpapers). The original signing,
+download verification, review and signed catalog publication steps above still apply. The signed
+manifest authenticates the declaration; the signed catalog binds the complete release archive,
+including asset contents. Keep `minPulse` at or above the first compatible store host.

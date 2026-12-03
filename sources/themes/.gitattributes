@@ -1,0 +1,3 @@
+# Preserve the exact signed sources, including upstream CRLF in SVGs.
+*.json -text
+*.svg -text whitespace=trailing-space,cr-at-eol

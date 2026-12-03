@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "id": "pulse.theme.night-tide",
+  "publisher": "86f9a10e981d16ac677eb11b9c45e82bf38a7e00c0d3d271e84ef9e0d7a4762b",
+  "name": {
+    "zh": "夜潮",
+    "en": "Night Tide"
+  },
+  "summary": {
+    "zh": "夜色墨青配色，海玻璃强调色，附带一套安静的单栏布局",
+    "en": "A night-sea teal palette with a sea-glass accent and a calm one-pane layout"
+  },
+  "description": {
+    "zh": "夜色墨青配色，海玻璃强调色，附带一套安静的单栏布局",
+    "en": "A night-sea teal palette with a sea-glass accent and a calm one-pane layout"
+  },
+  "category": "tools",
+  "icon": {
+    "glyph": "image",
+    "color": "#56C7BA"
+  },
+  "license": "Apache-2.0",
+  "source": "https://github.com/jimmgreen/pulse-extensions/tree/main/sources/themes/pulse.theme.night-tide",
+  "tags": [
+    "theme"
+  ],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-03",
+      "minPulse": "1.0.63",
+      "sdkPreview": 3,
+      "manifestSha256": "1557b2276c6bdc005f855afaac37189f24a4f22c9418c8f225cbbd4df4998dca",
+      "resources": [],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.theme.night-tide-2.0.0/pulse.theme.night-tide-2.0.0.pulse-ext",
+        "size": 3269,
+        "sha256": "c64390c7c498493be74608e9819b0d9676d92a301e65cb5de108078158a29203"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.theme.night-tide-2.0.0/pulse.theme.night-tide-2.0.0.pulse-ext.sig.json",
+        "size": 936,
+        "sha256": "3b338592a50c0273c723ee1993626e906f19822dbfdf1865b447944413d3e7aa"
+      },
+      "notes": {
+        "zh": "夜色墨青配色，海玻璃强调色，附带一套安静的单栏布局",
+        "en": "A night-sea teal palette with a sea-glass accent and a calm one-pane layout"
+      }
+    }
+  ]
+}
