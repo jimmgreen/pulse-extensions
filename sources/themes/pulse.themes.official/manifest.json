@@ -1,0 +1,501 @@
+{
+  "apiVersion": 1,
+  "id": "pulse.themes.official",
+  "name": "Pulse 官方主题合集",
+  "showcase": {
+    "version": "1.0.0",
+    "category": "theme",
+    "summary": {
+      "zh": "包含晨雾、青灰、燕麦、夜灯、夜潮五款官方主题、配套布局与图标，以及独立的线性图标。",
+      "en": "Five official themes: Morning Mist, Slate, Oat, Lamplight and Night Tide, with matching layouts and icons, plus the standalone Line icons."
+    }
+  },
+  "contributes": {
+    "layouts": [
+      {
+        "id": "quiet",
+        "name": {
+          "zh": "通顶侧栏 · 安静",
+          "en": "Full sidebar · quiet"
+        },
+        "profile": {
+          "pulseUiProfile": 1,
+          "base": "pro",
+          "ui_sidebar_full": true,
+          "sidebar_width": 216,
+          "ui_radius": 4,
+          "ui_spacing": 6,
+          "row_height": 32,
+          "ui_title_buttons": "layout,settings,|,theme,-win,-ai",
+          "ui_status_items": "count,sel,git,-ai,-undo"
+        }
+      },
+      {
+        "id": "compact",
+        "name": {
+          "zh": "紧凑",
+          "en": "Compact"
+        },
+        "profile": {
+          "pulseUiProfile": 1,
+          "base": "standard",
+          "ui_commands": 1,
+          "ui_status_bar": false,
+          "row_height": 28,
+          "ui_spacing": 2,
+          "ui_bar_height": 40,
+          "ui_sidebar_lite": true,
+          "ui_selection_float": true,
+          "ui_title_buttons": "layout,settings,|,theme,-win,-ai",
+          "tray_hide_when_empty": true
+        }
+      },
+      {
+        "id": "oat-one-row",
+        "name": {
+          "zh": "侧栏通顶 · 一行标题栏",
+          "en": "Full sidebar · one-row title bar"
+        },
+        "profile": {
+          "pulseUiProfile": 1,
+          "base": "pro",
+          "ui_sidebar_full": true,
+          "sidebar_width": 210,
+          "ui_tabs": false,
+          "ui_address_in_title": true,
+          "ui_commands": 2,
+          "ui_status_bar": false,
+          "ui_selection_float": true,
+          "ui_radius": 8,
+          "ui_spacing": 8,
+          "ui_title_buttons": "layout,settings,|,theme,-win,-ai",
+          "default_view": "icons",
+          "tray_hide_when_empty": true,
+          "sidebar_hidden": 37,
+          "list_mtime_other_views": false,
+          "list_icon_folder_size": false
+        }
+      },
+      {
+        "id": "lamplight-one-row",
+        "name": {
+          "zh": "一行标题栏",
+          "en": "One-row title bar"
+        },
+        "profile": {
+          "pulseUiProfile": 1,
+          "base": "pro",
+          "ui_address_in_title": true,
+          "ui_commands": 2,
+          "ui_selection_float": true,
+          "ui_sidebar_lite": true,
+          "row_height": 32,
+          "ui_radius": 4,
+          "ui_title_buttons": "layout,settings,|,theme,ai,-win",
+          "ui_status_items": "count,sel,git,-ai,-undo",
+          "tray_hide_when_empty": true,
+          "vertical_tabs": true
+        }
+      },
+      {
+        "id": "calm",
+        "name": {
+          "zh": "静水 · 单栏通顶",
+          "en": "Still water, one pane"
+        },
+        "profile": {
+          "pulseUiProfile": 1,
+          "base": "pro",
+          "panes": "single",
+          "ui_sidebar_full": true,
+          "sidebar_width": 220,
+          "ui_commands": 1,
+          "ui_toolbar_labels": false,
+          "ui_selection_float": true,
+          "ui_bar_height": 44,
+          "ui_spacing": 8,
+          "ui_radius": 8,
+          "row_height": 32,
+          "list_zebra_rows": false,
+          "favorites_bar": false,
+          "ui_title_buttons": "layout,settings,|,theme,-win,-ai",
+          "ui_status_items": "count,sel,git,-ai,-undo",
+          "tray_hide_when_empty": true
+        }
+      }
+    ],
+    "themes": [
+      {
+        "id": "mist",
+        "name": {
+          "zh": "晨雾",
+          "en": "Morning Mist"
+        },
+        "base": "light",
+        "accent": "#2F7D9B",
+        "light": {
+          "background": "#E9EFF2",
+          "text": "#1F2E37",
+          "textSecondary": "#586973",
+          "textDisabled": "#93A2AB",
+          "fillHover": "#2F6D850F",
+          "fillSelectedInactive": "#2F6D8516",
+          "fillInput": "#FFFFFFEB",
+          "strokeCard": "#D6E1E6",
+          "strokeDivider": "#E2E9ED",
+          "surfaceTitle": "#E9EFF2",
+          "surfaceSheet": "#F3F6F8",
+          "surfaceCard": "#FFFFFF",
+          "surfaceFlyout": "#FFFFFF",
+          "headerBackground": "#F6F9FA",
+          "tabBackground": "#E9EFF2",
+          "tabActiveBackground": "#F3F6F8",
+          "statusBackground": "#F3F6F8"
+        },
+        "metrics": {
+          "radiusWindow": 12,
+          "radiusControl": 6,
+          "radiusFlyout": 12
+        },
+        "material": {
+          "effect": "liquid-glass",
+          "glass": {
+            "style": "balanced",
+            "opacity": 80,
+            "thickness": 26,
+            "ior": 1.42,
+            "dispersion": 4,
+            "glare": 80,
+            "angle": -50,
+            "frost": 40,
+            "tint": {
+              "light": "#CDE2EA9C",
+              "dark": "#18303AA8"
+            }
+          }
+        },
+        "appearance": {
+          "contrast": "soft",
+          "selection": "fill",
+          "tabs": "pill",
+          "icons": {
+            "twoTone": true,
+            "stroke": 1.5,
+            "tones": {
+              "nav": "#2F7D9B",
+              "clip": "#2F7D9B",
+              "new": "#2E8B6A",
+              "edit": "#B9772E",
+              "danger": "#C2453B",
+              "view": "#6B6BC6",
+              "place": "#C99A2E"
+            }
+          }
+        },
+        "layout": "quiet"
+      },
+      {
+        "id": "graphite",
+        "name": {
+          "zh": "青灰",
+          "en": "Slate"
+        },
+        "base": "system",
+        "accent": "#4A63D8",
+        "light": {
+          "background": "#EEEEF1",
+          "text": "#1F2329",
+          "textSecondary": "#5E6672",
+          "textDisabled": "#9AA0AA",
+          "fillHover": "#1F23290D",
+          "fillPressed": "#1F232914",
+          "fillSelectedInactive": "#1F232912",
+          "strokeCard": "#E1E2E7",
+          "strokeDivider": "#EAEBEE",
+          "surfaceTitle": "#EEEEF1",
+          "surfaceSheet": "#F7F7F9",
+          "surfaceCard": "#FFFFFF",
+          "headerBackground": "#F7F7F9",
+          "tabBackground": "#EEEEF1",
+          "tabActiveBackground": "#F7F7F9",
+          "statusBackground": "#F7F7F9",
+          "scrollbarThumb": "#8A90997A"
+        },
+        "dark": {
+          "background": "#15171A",
+          "text": "#E6E8EC",
+          "textSecondary": "#E6E8EC9E",
+          "surfaceTitle": "#15171A",
+          "surfaceSheet": "#1B1E22",
+          "surfaceCard": "#22262B",
+          "surfaceFlyout": "#272B31",
+          "headerBackground": "#1B1E22",
+          "tabBackground": "#15171A",
+          "tabActiveBackground": "#22262B",
+          "statusBackground": "#1B1E22",
+          "strokeCard": "#FFFFFF0F",
+          "strokeDivider": "#FFFFFF14"
+        },
+        "metrics": {
+          "radiusWindow": 8,
+          "radiusControl": 4,
+          "radiusFlyout": 8
+        },
+        "appearance": {
+          "selection": "fill",
+          "tabs": "line",
+          "icons": {
+            "twoTone": false,
+            "stroke": 1.5
+          }
+        },
+        "layout": "compact",
+        "iconTheme": "slate-files"
+      },
+      {
+        "id": "finder-style",
+        "name": {
+          "zh": "燕麦",
+          "en": "Oat"
+        },
+        "base": "light",
+        "accent": "#B4562E",
+        "light": {
+          "background": "#EFE8DC",
+          "text": "#3B3226",
+          "textSecondary": "#7B6F5F",
+          "textDisabled": "#A89D8E",
+          "fillHover": "#785A320F",
+          "fillSelectedInactive": "#785A3214",
+          "fillInput": "#FFFDF8EB",
+          "strokeCard": "#E4D9C8",
+          "strokeDivider": "#ECE4D6",
+          "surfaceTitle": "#EFE8DC",
+          "surfaceSheet": "#F8F4EC",
+          "surfaceCard": "#FFFDF8",
+          "surfaceFlyout": "#FFFDF8",
+          "headerBackground": "#FBF8F2",
+          "tabBackground": "#EFE8DC",
+          "tabActiveBackground": "#F8F4EC",
+          "statusBackground": "#F8F4EC"
+        },
+        "metrics": {
+          "radiusWindow": 16,
+          "radiusControl": 10,
+          "radiusFlyout": 16
+        },
+        "appearance": {
+          "contrast": "soft",
+          "selection": "fill",
+          "tabs": "pill",
+          "icons": {
+            "twoTone": true,
+            "stroke": 2,
+            "tones": {
+              "nav": "#B4562E",
+              "clip": "#B4562E",
+              "new": "#4E8A3E",
+              "edit": "#C07A1E",
+              "danger": "#B23A2A",
+              "view": "#7A5C9E",
+              "place": "#C7860A"
+            }
+          }
+        },
+        "layout": "oat-one-row",
+        "iconTheme": "oat-files"
+      },
+      {
+        "id": "ink",
+        "name": {
+          "zh": "夜灯",
+          "en": "Lamplight"
+        },
+        "base": "dark",
+        "accent": "#E0A458",
+        "dark": {
+          "background": "#0E0E10",
+          "text": "#EDEAE4",
+          "textSecondary": "#EDEAE49E",
+          "textDisabled": "#EDEAE461",
+          "fillHover": "#FFF1DC11",
+          "fillSelectedInactive": "#FFF1DC14",
+          "fillInput": "#FFF1DC0D",
+          "strokeCard": "#FFF1DC12",
+          "strokeDivider": "#FFF1DC13",
+          "surfaceTitle": "#0E0E10",
+          "surfaceSheet": "#141416",
+          "surfaceCard": "#1A1A1E",
+          "surfaceFlyout": "#202024",
+          "headerBackground": "#17171A",
+          "tabBackground": "#0E0E10",
+          "tabActiveBackground": "#1A1A1E",
+          "statusBackground": "#141416",
+          "success": "#8FD6A8",
+          "warning": "#EBC46B"
+        },
+        "metrics": {
+          "radiusWindow": 10,
+          "radiusControl": 6,
+          "radiusFlyout": 10
+        },
+        "material": {
+          "effect": "acrylic-material"
+        },
+        "appearance": {
+          "contrast": "standard",
+          "selection": "bar",
+          "tabs": "line",
+          "icons": {
+            "twoTone": false,
+            "stroke": 1.5
+          }
+        },
+        "layout": "lamplight-one-row",
+        "iconTheme": "lamplight-files"
+      },
+      {
+        "id": "abyss",
+        "name": {
+          "zh": "夜潮",
+          "en": "Night Tide"
+        },
+        "base": "dark",
+        "accent": "#56C7BA",
+        "dark": {
+          "background": "#0A1114",
+          "text": "#D9E6E8",
+          "textSecondary": "#D9E6E894",
+          "textDisabled": "#D9E6E857",
+          "fillHover": "#9BE3DA0F",
+          "fillPressed": "#9BE3DA17",
+          "fillSelected": "#56C7BA29",
+          "fillSelectedInactive": "#9BE3DA12",
+          "listSelectedOutline": "#56C7BA",
+          "fillInput": "#121E23",
+          "fillInputHover": "#16242A",
+          "fillInputFocus": "#0E171B",
+          "strokeInputBottom": "#56C7BA4D",
+          "strokeCard": "#9BE3DA12",
+          "strokeDivider": "#9BE3DA0F",
+          "surfaceTitle": "#0A1114",
+          "surfaceSheet": "#0E171B",
+          "surfaceCard": "#111C21",
+          "surfaceFlyout": "#16242B",
+          "headerBackground": "#111C21",
+          "tabBackground": "#0A1114",
+          "tabActiveBackground": "#111C21",
+          "statusBackground": "#0A1114",
+          "scrollbarThumb": "#9BE3DA33",
+          "iconFolder": "#5FBFB4",
+          "iconFile": "#8AA6AB",
+          "success": "#6FD3A8",
+          "warning": "#E6C27A",
+          "info": "#6CB8E6",
+          "danger": "#F0857A"
+        },
+        "metrics": {
+          "radiusWindow": 12,
+          "radiusControl": 6,
+          "radiusFlyout": 12
+        },
+        "appearance": {
+          "contrast": "soft",
+          "selection": "fill",
+          "tabs": "pill",
+          "icons": {
+            "twoTone": true,
+            "stroke": 1.5,
+            "tones": {
+              "nav": "#56C7BA",
+              "clip": "#7ED6E0",
+              "new": "#6FD3A8",
+              "edit": "#9CCFD8",
+              "danger": "#F0857A",
+              "view": "#8FB7E8",
+              "place": "#5FBFB4"
+            }
+          }
+        },
+        "layout": "calm",
+        "iconTheme": "night-tide-files"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "slate-files",
+        "name": {
+          "zh": "青灰 · 线性图标",
+          "en": "Slate line icons"
+        },
+        "base": "fallback",
+        "defaultFolder": "icons/slate-folder.svg",
+        "defaultFile": "icons/slate-file.svg",
+        "fileExtensions": {
+          ".md": "icons/slate-md.svg",
+          ".html": "icons/slate-html.svg",
+          ".htm": "icons/slate-html.svg"
+        }
+      },
+      {
+        "id": "oat-files",
+        "name": {
+          "zh": "牛皮纸文件夹",
+          "en": "Kraft folders"
+        },
+        "base": "fallback",
+        "defaultFolder": "icons/oat-folder.svg",
+        "defaultFile": "icons/oat-file.svg",
+        "fileExtensions": {
+          ".md": "icons/oat-md.svg",
+          ".html": "icons/oat-html.svg",
+          ".htm": "icons/oat-html.svg"
+        }
+      },
+      {
+        "id": "lamplight-files",
+        "name": {
+          "zh": "夜灯 · 霓虹图标",
+          "en": "Lamplight neon icons"
+        },
+        "base": "fallback",
+        "defaultFolder": "icons/lamplight-folder.svg",
+        "defaultFile": "icons/lamplight-file.svg",
+        "fileExtensions": {
+          ".md": "icons/lamplight-md.svg",
+          ".html": "icons/lamplight-html.svg",
+          ".htm": "icons/lamplight-html.svg"
+        }
+      },
+      {
+        "id": "night-tide-files",
+        "name": {
+          "zh": "夜潮 · 海玻璃图标",
+          "en": "Night Tide sea-glass icons"
+        },
+        "base": "fallback",
+        "defaultFolder": "icons/night-tide-folder.svg",
+        "defaultFile": "icons/night-tide-file.svg",
+        "fileExtensions": {
+          ".md": "icons/night-tide-md.svg",
+          ".html": "icons/night-tide-html.svg",
+          ".htm": "icons/night-tide-html.svg"
+        }
+      },
+      {
+        "id": "line",
+        "name": {
+          "zh": "线性图标",
+          "en": "Line icons"
+        },
+        "base": "fallback",
+        "defaultFolder": "icons/line-folder.svg",
+        "defaultFile": "icons/line-file.svg",
+        "fileExtensions": {
+          ".zip": "icon:archive",
+          ".7z": "icon:archive"
+        }
+      }
+    ]
+  }
+}

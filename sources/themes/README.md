@@ -1,6 +1,6 @@
 # Official visual package sources
 
-The manifests and SVGs in these directories are the exact bytes in the signed release archives. They originate in Pulse's examples/themes (source tree d50ed98; official package IDs assigned here). These sources are licensed under the accompanying Apache License 2.0. This license applies to this source subtree.
+The manifests and SVGs in these directories are the exact bytes in the signed release archives. The original standalone sources originate in Pulse's examples/themes (source tree d50ed98; official package IDs assigned here). The active store listing is the combined pulse.themes.official package: five color themes, their layouts and icons, and the separately selectable Line icons. The six standalone source directories and their historical release assets remain available. These sources are licensed under the accompanying Apache License 2.0. This license applies to this source subtree.
 
 Use the matching Pulse SDK and a host with theme/layout/iconTheme manifest support:
 
