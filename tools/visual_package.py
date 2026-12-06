@@ -41,18 +41,47 @@ def verify_svg(raw):
                 'unsupported SVG path or paint')
 
 
-def verify(archive, manifest_bytes):
-    manifest = parse_json(manifest_bytes)
-    require(set(manifest) <= {'apiVersion', 'id', 'name', 'showcase', 'contributes', 'resources'} and
-            type(manifest['apiVersion']) is int and manifest['apiVersion'] == 1 and
-            manifest.get('resources', []) == [], 'visual packages must be declarative and permission-free')
-    parts = manifest['contributes']
-    require(isinstance(parts, dict) and parts and set(parts) <= {'themes', 'layouts', 'iconThemes'} and
-            all(isinstance(items, list) and items and all(isinstance(i, dict) for i in items)
-                for items in parts.values()), 'unsupported contributions')
-    require(all('wallpaper' not in theme for theme in parts.get('themes', [])), 'wallpapers not supported yet')
+_WALLPAPER_PATH_RE = re.compile(r'wall/[a-z0-9][a-z0-9_-]{0,63}\.(?:jpg|jpeg|png|webp)')
+_ICON_PATH_RE = re.compile(r'icons/[a-z0-9][a-z0-9_-]{0,63}\.svg')
+MAX_ICON_BYTES = 128 * 1024
+MAX_WALLPAPER_BYTES = 16 * 1024 * 1024
+MAX_TOTAL_VISUAL_BYTES = 64 * 1024 * 1024
+MAX_VISUAL_FILES = 512
+
+
+def verify_wallpaper(name, raw):
+    ext = name.rsplit('.', 1)[-1].lower()
+    if ext in ('jpg', 'jpeg'):
+        require(len(raw) >= 4 and raw.startswith(b'\xff\xd8\xff') and b'\xff\xd9' in raw[-32:],
+                'invalid JPEG wallpaper payload')
+    elif ext == 'png':
+        require(len(raw) >= 16 and raw.startswith(b'\x89PNG\r\n\x1a\n'), 'invalid PNG wallpaper payload')
+    elif ext == 'webp':
+        require(len(raw) >= 12 and raw[:4] == b'RIFF' and raw[8:12] == b'WEBP', 'invalid WebP wallpaper payload')
+    else:
+        raise ValueError('unsupported wallpaper extension')
+
+
+def _collect_wallpapers(themes):
     wanted = set()
-    for theme in parts.get('iconThemes', []):
+    for theme in themes:
+        if 'wallpaper' not in theme:
+            continue
+        wp = theme['wallpaper']
+        if isinstance(wp, str):
+            paths = [wp]
+        else:
+            require(isinstance(wp, dict) and wp and set(wp) <= {'light', 'dark'}, 'invalid wallpaper declaration')
+            paths = [wp[k] for k in ('light', 'dark') if k in wp]
+        for path in paths:
+            require(isinstance(path, str) and _WALLPAPER_PATH_RE.fullmatch(path), 'invalid wallpaper asset path')
+            wanted.add(path)
+    return wanted
+
+
+def _collect_icons(icon_themes):
+    wanted = set()
+    for theme in icon_themes:
         values = [theme[k] for k in ('defaultFolder', 'defaultFolderOpen', 'defaultFile') if k in theme]
         for k in ('fileExtensions', 'fileNames', 'folderNames'):
             mapping = theme.get(k, {})
@@ -62,23 +91,48 @@ def verify(archive, manifest_bytes):
             require(isinstance(value, str), 'invalid icon reference')
             if re.fullmatch(r'icon:[a-z0-9._-]+', value):
                 continue
-            require(re.fullmatch(r'icons/[a-z0-9][a-z0-9_-]{0,63}\.svg', value), 'invalid asset path')
+            require(_ICON_PATH_RE.fullmatch(value), 'invalid asset path')
             wanted.add(value)
-    require(len(wanted) <= 128, 'too many SVG assets')
+    return wanted
+
+
+def verify(archive, manifest_bytes):
+    manifest = parse_json(manifest_bytes)
+    require(set(manifest) <= {'apiVersion', 'id', 'name', 'showcase', 'contributes', 'resources'} and
+            type(manifest['apiVersion']) is int and manifest['apiVersion'] == 1 and
+            manifest.get('resources', []) == [], 'visual packages must be declarative and permission-free')
+    parts = manifest['contributes']
+    require(isinstance(parts, dict) and parts and set(parts) <= {'themes', 'layouts', 'iconThemes'} and
+            all(isinstance(items, list) and items and all(isinstance(i, dict) for i in items)
+                for items in parts.values()), 'unsupported contributions')
+    wanted_icons = _collect_icons(parts.get('iconThemes', []))
+    wanted_wallpapers = _collect_wallpapers(parts.get('themes', []))
+    require(wanted_icons.isdisjoint(wanted_wallpapers), 'overlapping icon and wallpaper asset paths')
+    wanted = wanted_icons | wanted_wallpapers
+    require(len(wanted) <= MAX_VISUAL_FILES, 'too many visual assets')
     entries = archive.infolist()
     require(len(entries) == len(wanted) + 2 and {e.filename for e in entries} ==
             wanted | {'manifest.json', 'package.json'}, 'package members do not match the visual references')
     for item in entries:
+        if item.filename in wanted_icons:
+            max_bytes = MAX_ICON_BYTES
+        elif item.filename in wanted_wallpapers:
+            max_bytes = MAX_WALLPAPER_BYTES
+        else:
+            max_bytes = 65536
         require(stat.S_IFMT(item.external_attr >> 16) in (0, stat.S_IFREG) and
                 not item.external_attr & 0x410 and not item.flag_bits & 1 and
                 item.compress_type in (zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED) and
-                0 < item.file_size <= (128 * 1024 if item.filename in wanted else 65536),
+                0 < item.file_size <= max_bytes,
                 'invalid visual archive member')
-    require(sum(e.file_size for e in entries) <= 4 * 1024 * 1024, 'visual package too large')
+    require(sum(e.file_size for e in entries) <= MAX_TOTAL_VISUAL_BYTES, 'visual package too large')
     assets = []
     for name in sorted(wanted):
         raw = archive.read(name)
-        verify_svg(raw)
+        if name in wanted_icons:
+            verify_svg(raw)
+        else:
+            verify_wallpaper(name, raw)
         assets.append({'path': name, 'sha256': hashlib.sha256(raw).hexdigest()})
     expected = {'format': 'pulse-extension-local', 'formatVersion': 3 if assets else 1, 'apiVersion': 1,
                 'id': manifest['id'], 'manifestSha256': hashlib.sha256(manifest_bytes).hexdigest()}

@@ -1,9 +1,17 @@
 # Official visual package sources
 
-The manifests and SVGs in these directories are the exact bytes in the signed release archives. The original standalone sources originate in Pulse's examples/themes (source tree d50ed98; official package IDs assigned here). The active store listing is the combined pulse.themes.official package: five color themes, their layouts and icons, and the separately selectable Line icons. The six standalone source directories and their historical release assets remain available. These sources are licensed under the accompanying Apache License 2.0. This license applies to this source subtree.
+The manifest, SVGs, and wallpaper images under `pulse.themes.official/` are the exact bytes in the signed `pulse.themes.official-2.0.0.pulse-ext` release archive.
 
-Use the matching Pulse SDK and a host with theme/layout/iconTheme manifest support:
+Version 2.0.0 consolidates and replaces the six earlier standalone packs with three redesigned dual-look themes imported from Pulse `examples/themes`:
+
+- `tide` (雾潮: 晨雾 / 夜潮) — `wall/mist.jpg` + `wall/tide.jpg`, frosted panels (`panelTransparency: 45`, `wallpaperBlur: 18`), `tide` layout, `tide-files` icons
+- `oat` (燕麦: 燕麦 / 可可) — `wall/paper.jpg` + `wall/cocoa.jpg`, solid warm paper aesthetic, `oat` layout, `oat-files` icons
+- `aurora` (极光: 晨曦 / 极夜) — `wall/aurora-dawn.jpg` + `wall/aurora-night.jpg`, acrylic with cool aurora wallpapers, `aurora` layout, `aurora-files` icons
+
+These sources are licensed under the accompanying Apache License 2.0 (`LICENSE` in this directory).
+
+Use a matching Pulse SDK/host (`1.0.63+` with dual-look accents & bundled wallpaper support):
 
     python tools/extensions/pulse_ext.py --pulse <compatible-pulse.exe> --json pack <source>/manifest.json --output <id>-<version>.pulse-ext
 
-Inspect the output before signing: the ZIP must contain only manifest.json, package.json, and the declared SVGs. The SDK writes timestamps into ZIP members, so a new build may have a different container hash. Compare the exact manifest and SVG bytes to these checked-in files and the metadata hashes before producing a new release. Sign the raw manifest using the existing release process. The signed store catalog separately binds the exact archive and detached signature bytes.
+Before signing, inspect the ZIP to verify it contains only `manifest.json`, `package.json`, the 12 declared `icons/*.svg` files, and the 6 declared `wall/*.jpg` wallpapers, and verify with `tools/catalog.py` and `tools/visual_package.py`.

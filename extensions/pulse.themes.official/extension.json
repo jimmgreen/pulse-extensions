@@ -7,12 +7,12 @@
   "en": "Pulse Official Theme Collection"
  },
  "summary": {
-  "zh": "包含晨雾、青灰、燕麦、夜灯、夜潮五款官方主题、配套布局与图标，以及独立的线性图标。",
-  "en": "Five official Pulse themes with matching layouts and icons, plus the standalone Line icons."
+  "zh": "包含雾潮、燕麦、极光三套双外观官方主题，附带浅/深壁纸、配套图标与窗口布局。",
+  "en": "Three dual-look official Pulse themes (Tide, Oat, Aurora) with light/dark wallpapers, icons, and layouts."
  },
  "description": {
-  "zh": "一次安装五套配色、配套布局和图标。需要支持主题合集的 Pulse 1.0.63 构建；较早的同版本测试构建最多支持四套图标方案。原独立包的历史下载保留。",
-  "en": "Install five themes with their layouts and icons. Requires a collection-capable Pulse 1.0.63 build; earlier 1.0.63 test builds support at most four icon themes. Standalone archives remain available."
+  "zh": "一次安装雾潮（晨雾/夜潮）、燕麦（燕麦/可可）、极光（晨曦/极夜）三套重构后的官方双外观主题，每套均附带按浅/深外观切换的壁纸、配套文件图标与窗口布局。需要支持双外观强调色与壁纸资产的 Pulse 1.0.63 及以上版本。",
+  "en": "Install three redesigned dual-look official themes — Tide (Mist / Night Tide), Oat (Oat / Cocoa), and Aurora (Dawn / Night) — each with light/dark wallpapers, matching file icons, and a layout. Requires a Pulse 1.0.63+ build with dual-look accents and bundled wallpaper support."
  },
  "category": "tools",
  "icon": {
@@ -28,25 +28,25 @@
  ],
  "versions": [
   {
-   "version": "1.0.0",
-   "released": "2026-12-03",
+   "version": "2.0.0",
+   "released": "2026-12-06",
    "minPulse": "1.0.63",
    "sdkPreview": 3,
-   "manifestSha256": "fc256eb4dfc55771a692e46ec112dac67eeba689d8a7a23f74433f93603f842d",
+   "manifestSha256": "23cffc5dc3a935e90261e25b71cf127bb09b622847446ac013710ab6010ebaa7",
    "resources": [],
    "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.themes.official-1.0.0/pulse.themes.official-1.0.0.pulse-ext",
-    "size": 10452,
-    "sha256": "33e04974bd762154079bb161b26e929f5ad5ee6f566bf67e1a6874a7c45e60c7"
+    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.themes.official-2.0.0/pulse.themes.official-2.0.0.pulse-ext",
+    "size": 744512,
+    "sha256": "2146f540c8c771eae3e22039ba6f3842e75850c76d440ab3fcbd803ba60a536e"
    },
    "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.themes.official-1.0.0/pulse.themes.official-1.0.0.pulse-ext.sig.json",
+    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.themes.official-2.0.0/pulse.themes.official-2.0.0.pulse-ext.sig.json",
     "size": 936,
-    "sha256": "ce46aadaeb1cd2946b53b29cfe7d483c406a484b05c049986f33efd8ed4fd396"
+    "sha256": "0a3c1073e52d84aae189033e53d4dcedbc808ef20d209b791a98c3025240875a"
    },
    "notes": {
-    "zh": "一次安装五套配色、配套布局和图标。需要支持主题合集的 Pulse 1.0.63 构建；较早的同版本测试构建最多支持四套图标方案。原独立包的历史下载保留。",
-    "en": "Install five themes with their layouts and icons. Requires a collection-capable Pulse 1.0.63 build; earlier 1.0.63 test builds support at most four icon themes. Standalone archives remain available."
+    "zh": "精简重构为雾潮（晨雾/夜潮）、燕麦（燕麦/可可）、极光（晨曦/极夜）三套双外观官方主题，每套均附带浅/深壁纸、配套文件图标与窗口布局。",
+    "en": "Redesigned into three dual-look official themes — Tide (Mist / Night Tide), Oat (Oat / Cocoa), and Aurora (Dawn / Night) — each with light/dark wallpapers, matching icons, and a layout."
    }
   }
  ]

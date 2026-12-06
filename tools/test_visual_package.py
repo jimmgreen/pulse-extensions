@@ -10,6 +10,9 @@ import visual_package
 
 SVG = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 2L4 4" stroke="#123456"/></svg>'
 REF = 'icons/folder.svg'
+JPG = b'\xff\xd8\xff\xe0\x00\x10JFIF\x00\xff\xd9'
+PNG = b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+WEBP = b'RIFF\x18\x00\x00\x00WEBPVP8 '
 
 
 def sample():
@@ -64,6 +67,25 @@ class VisualPackages(unittest.TestCase):
             check(sample(), {REF: SVG.replace(b'stroke="#123456"', b'style="color:red"')})
         with self.assertRaises(ValueError):
             check(sample(), {REF: b'A' * (128 * 1024 + 1)})
+
+    def test_valid_and_invalid_wallpapers(self):
+        base = lambda wp: {'apiVersion': 1, 'id': 'pulse.theme.sample', 'name': 'S',
+                           'contributes': {'themes': [{'id': 't', 'name': 'T', 'wallpaper': wp}]}}
+        check(base('wall/day.jpg'), {'wall/day.jpg': JPG})
+        check(base({'light': 'wall/day.png', 'dark': 'wall/night.webp'}),
+              {'wall/day.png': PNG, 'wall/night.webp': WEBP})
+        for bad_wp in ['day.jpg', 'wall/../day.jpg', 'wall/DAY.jpg', 'wall/sub/day.jpg', 'wall/day.bmp', {}, {'other': 'wall/x.jpg'}]:
+            assets = {bad_wp: JPG} if isinstance(bad_wp, str) else {'wall/x.jpg': JPG}
+            with self.subTest(bad_wp=bad_wp), self.assertRaises(ValueError):
+                check(base(bad_wp), assets)
+        with self.assertRaises(ValueError):
+            check(base('wall/bad.jpg'), {'wall/bad.jpg': PNG})
+        with self.assertRaises(ValueError):
+            check(base('wall/bad.png'), {'wall/bad.png': JPG})
+        with self.assertRaises(ValueError):
+            check(base('wall/bad.webp'), {'wall/bad.webp': b'RIFF\x00\x00\x00\x00AVI '})
+        with self.assertRaises(ValueError):
+            check(base('wall/too-big.jpg'), {'wall/too-big.jpg': b'\xff\xd8\xff' + b'\x00' * (16 * 1024 * 1024) + b'\xff\xd9'})
 
 
 if __name__ == '__main__':
