@@ -21,8 +21,39 @@
     "color": "#2563EB"
   },
   "license": "MIT",
-  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.23",
+  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.24",
   "versions": [
+    {
+      "version": "1.0.24",
+      "released": "2026-12-08",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "14cabcd63dff3b2cfd743bd0e39ff4bcdf45a2cda2cc0f16342bdf62510c696f",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.24/pulse.desktop-1.0.24.pulse-ext",
+        "size": 3908161,
+        "sha256": "91d9bd89eacbe47664b58b57d980ec67f0e227a073595590dbcafc29d30a9161"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.24/pulse.desktop-1.0.24.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "5b43e7f279c029571f93f8d766d501b3e99fe5182097dbd1a725c88a13f84545"
+      },
+      "notes": {
+        "zh": "台前调度大更新：舞台可以同时放多个应用（程序坞右键「台前调度设置」里选 1–4 个，默认 3 个；选 1 个与以前一样单击即换台）。单击卡片就上台，舞台满了只让最久没用的那一个退回侧栏；Ctrl+单击只看它，Shift+单击加入不挤。顶部舞台栏用桌面的液态玻璃，显示台上的应用、已用席位和下一个让位的应用，可单击切换、× 送回侧栏、右键锁成组合或拆开。侧栏不再滚动：最近的是大卡片，其余进图标架，侧栏应用数可选 6 / 12 / 20；桌面分组和图标会自动避开侧栏这一列。快速连续切换时窗口立即出来，不再等动画落地。修复 QQ 等关闭到托盘的应用被收进侧栏后再也打不开的问题。另含：程序坞标签与窗口预览改进、单实例接管、应用抽屉和 GPU 神奇效果。",
+        "en": "Stage Manager holds several apps (1-4 seats in the Dock menu's Stage Manager settings, 3 by default; 1 keeps swap-on-click). A click brings a card up and only the app used longest ago steps back; Ctrl+click shows only it, Shift+click joins. A Liquid Glass stage bar shows the apps up, the seats and who steps back next. The strip no longer scrolls (older apps wait as icons; list 6, 12 or 20) and desktop items keep clear of it. Quick switching brings windows up at once. Fixed tray apps such as QQ not reopening after being tucked away. Also: Dock label and preview fixes, app drawer, GPU Genie.",
+        "tw": "幕前調度大更新：舞台可以同時放多個應用程式（程式塢右鍵「幕前調度設定」裡選 1–4 個，預設 3 個；選 1 個與以前一樣按一下即換台）。按一下卡片就上台，舞台滿了只讓最久沒用的那一個退回側欄；Ctrl+按一下只看它，Shift+按一下加入不擠。頂部舞台欄採用桌面的液態玻璃，顯示台上的應用程式、已用席位和下一個讓位的應用程式，可按一下切換、× 送回側欄、右鍵鎖成組合或拆開。側欄不再捲動：最近的是大卡片，其餘進圖示架，側欄應用程式數可選 6 / 12 / 20；桌面分組和圖示會自動避開側欄這一欄。快速連續切換時視窗立即出現，不再等動畫落地。修復 QQ 等關閉到系統匣的應用程式被收進側欄後再也打不開的問題。另含：程式塢標籤與視窗預覽改進、單一執行個體接管、應用程式抽屜和 GPU 神奇效果。"
+      }
+    },
     {
       "version": "1.0.23",
       "released": "2026-11-30",
