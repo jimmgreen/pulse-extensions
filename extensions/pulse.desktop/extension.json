@@ -21,8 +21,39 @@
     "color": "#2563EB"
   },
   "license": "MIT",
-  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.24",
+  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.25",
   "versions": [
+    {
+      "version": "1.0.25",
+      "released": "2026-12-08",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "69d43f80c322bd854738a704e8c56f0f963f0b612575f97c317a703d60c2eb2a",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.25/pulse.desktop-1.0.25.pulse-ext",
+        "size": 3926033,
+        "sha256": "1dff6fee16ae503ed0ef98f0e29811e312789518a1569f298da44b758494db6f"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.25/pulse.desktop-1.0.25.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "1ce508a55ffdcb94c4b649c5627c9f1dfa0d1385d26d6fa6b3f94cfe0308dd70"
+      },
+      "notes": {
+        "zh": "全屏应用时从屏幕边缘唤出的程序坞恢复液态玻璃材质，并有滑入滑出、悬停放大、名称提示和按下效果。应用程序抽屉会记住上次的应用列表和图标，插件更新或重启后打开不再重新扫描、逐个加载图标。台前调度卡片下不再显示「上台 · xx 让位」提示。",
+        "en": "The Dock called up at the screen edge over a fullscreen app has its Liquid Glass back, with the slide, magnification, name tips and press. The app drawer keeps its apps and icons, so after an update or restart it opens at once instead of scanning and loading every icon again. Stage Manager cards no longer show the \"comes up / steps back\" line.",
+        "tw": "全螢幕應用程式時從螢幕邊緣喚出的程式塢恢復液態玻璃材質，並有滑入滑出、懸停放大、名稱提示和按下效果。應用程式抽屜會記住上次的應用程式清單和圖示，外掛程式更新或重新啟動後開啟不再重新掃描、逐一載入圖示。幕前調度卡片下不再顯示「上台 · xx 讓位」提示。"
+      }
+    },
     {
       "version": "1.0.24",
       "released": "2026-12-08",
