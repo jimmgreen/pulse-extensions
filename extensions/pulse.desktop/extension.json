@@ -1,429 +1,429 @@
 {
- "formatVersion": 1,
- "id": "pulse.desktop",
- "publisher": "86f9a10e981d16ac677eb11b9c45e82bf38a7e00c0d3d271e84ef9e0d7a4762b",
- "name": {
-  "zh": "桌面增强包",
-  "en": "Desktop Pack",
-  "tw": "桌面增強包"
- },
- "summary": {
-  "zh": "桌面分组、文件磁贴与 AI 收纳的公开测试版。",
-  "en": "Public test of desktop groups, file tiles and AI organization."
- },
- "description": {
-  "zh": "将桌面文件分组并以磁贴展示，提供 AI 收纳、桌面体检与外观设置。公开测试版，建议先在非关键桌面测试。Pulse 1.0.60 支持基础桌面功能；工作台、托盘、搜索与 Shell 菜单增强依赖更新的主程序，旧版会降级。",
-  "en": "Groups desktop files and displays tiles, with AI organization, health checks and appearance settings. Public test. Pulse 1.0.60 supports core desktop features; workbench, tray, search and Shell-menu enhancements require a newer host and degrade on older hosts."
- },
- "category": "tools",
- "icon": {
-  "glyph": "puzzle",
-  "color": "#2563EB"
- },
- "license": "MIT",
- "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.25",
- "versions": [
-  {
-   "version": "1.0.26",
-   "released": "2026-12-08",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "99a2e5d92bece33928696ff4a5dc879b5d058897b244a7385a9fcd5507946ac5",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.26/pulse.desktop-1.0.26.pulse-ext",
-    "size": 4299251,
-    "sha256": "b9e64c012e483bad2a08066ee77ffacd048734e2d048c2af852a90b1a2c612ec"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.26/pulse.desktop-1.0.26.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "dd114d5bf9e243b6aabc00228c268482ecf6c16f13b340d5d4b52e8d94ecb2d2"
-   },
-   "notes": {
-    "zh": "程序坞：右键应用显示跳转列表（最近文件、常用任务）；新增「强制退出」（会先说明未保存内容和后台进程）和「关闭所有窗口」；正在发声的应用可用滚轮调音量，Ctrl+单击静音，音量面板新增「应用」分区。通知显示真实内容，微信、飞书按会话显示未读和摘要（免打扰的不提醒）。多显示器：程序坞可跟随鼠标所在屏、仅主屏、固定到某块屏或所有屏幕，拔掉显示器自动回到主屏、接回后恢复。快捷键：Win+1…9 打开或切换程序坞上的应用，单按 Win 时自动隐藏的程序坞随开始菜单一起出现（可在设置里关闭）。",
-    "en": "Dock: jump lists on right-click; Force Quit (it names the unsaved work and background processes) and Close All Windows; scroll on a playing app for its volume, Ctrl+click to mute, and an Apps section in the volume panel. Notifications show their content; WeChat and Feishu show unread chats with a summary (muted ones stay quiet). Displays: the Dock follows the pointer, stays on the main display, sticks to one or shows on all, and comes back when a display returns. Win+1…9 opens or switches to Dock apps; the auto-hidden Dock comes up with the Start menu (optional).",
-    "tw": "程式塢：右鍵應用程式顯示跳躍清單；新增「強制結束」（會先說明未儲存內容和背景處理程序）和「關閉所有視窗」；正在發聲的應用程式可用滾輪調音量，Ctrl+按一下靜音，音量面板新增「應用程式」區段。通知顯示實際內容，微信、飛書按對話顯示未讀和摘要（勿擾的不提醒）。多顯示器：程式塢可跟隨滑鼠所在螢幕、僅主螢幕、固定到某個螢幕或所有螢幕，拔除顯示器自動回到主螢幕、接回後還原。快速鍵：Win+1…9 開啟或切換程式塢上的應用程式，單按 Win 時自動隱藏的程式塢隨開始功能表一起出現（可在設定中關閉）。"
-   }
+  "formatVersion": 1,
+  "id": "pulse.desktop",
+  "publisher": "86f9a10e981d16ac677eb11b9c45e82bf38a7e00c0d3d271e84ef9e0d7a4762b",
+  "name": {
+    "zh": "桌面增强包",
+    "en": "Desktop Pack",
+    "tw": "桌面增強包"
   },
-  {
-   "version": "1.0.25",
-   "released": "2026-12-08",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "69d43f80c322bd854738a704e8c56f0f963f0b612575f97c317a703d60c2eb2a",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.25/pulse.desktop-1.0.25.pulse-ext",
-    "size": 3926033,
-    "sha256": "1dff6fee16ae503ed0ef98f0e29811e312789518a1569f298da44b758494db6f"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.25/pulse.desktop-1.0.25.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "1ce508a55ffdcb94c4b649c5627c9f1dfa0d1385d26d6fa6b3f94cfe0308dd70"
-   },
-   "notes": {
-    "zh": "全屏应用时从屏幕边缘唤出的程序坞恢复液态玻璃材质，并有滑入滑出、悬停放大、名称提示和按下效果。应用程序抽屉会记住上次的应用列表和图标，插件更新或重启后打开不再重新扫描、逐个加载图标。台前调度卡片下不再显示「上台 · xx 让位」提示。",
-    "en": "The Dock called up at the screen edge over a fullscreen app has its Liquid Glass back, with the slide, magnification, name tips and press. The app drawer keeps its apps and icons, so after an update or restart it opens at once instead of scanning and loading every icon again. Stage Manager cards no longer show the \"comes up / steps back\" line.",
-    "tw": "全螢幕應用程式時從螢幕邊緣喚出的程式塢恢復液態玻璃材質，並有滑入滑出、懸停放大、名稱提示和按下效果。應用程式抽屜會記住上次的應用程式清單和圖示，外掛程式更新或重新啟動後開啟不再重新掃描、逐一載入圖示。幕前調度卡片下不再顯示「上台 · xx 讓位」提示。"
-   }
+  "summary": {
+    "zh": "桌面分组、文件磁贴与 AI 收纳的公开测试版。",
+    "en": "Public test of desktop groups, file tiles and AI organization."
   },
-  {
-   "version": "1.0.24",
-   "released": "2026-12-08",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "14cabcd63dff3b2cfd743bd0e39ff4bcdf45a2cda2cc0f16342bdf62510c696f",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.24/pulse.desktop-1.0.24.pulse-ext",
-    "size": 3908161,
-    "sha256": "91d9bd89eacbe47664b58b57d980ec67f0e227a073595590dbcafc29d30a9161"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.24/pulse.desktop-1.0.24.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "5b43e7f279c029571f93f8d766d501b3e99fe5182097dbd1a725c88a13f84545"
-   },
-   "notes": {
-    "zh": "台前调度大更新：舞台可以同时放多个应用（程序坞右键「台前调度设置」里选 1–4 个，默认 3 个；选 1 个与以前一样单击即换台）。单击卡片就上台，舞台满了只让最久没用的那一个退回侧栏；Ctrl+单击只看它，Shift+单击加入不挤。顶部舞台栏用桌面的液态玻璃，显示台上的应用、已用席位和下一个让位的应用，可单击切换、× 送回侧栏、右键锁成组合或拆开。侧栏不再滚动：最近的是大卡片，其余进图标架，侧栏应用数可选 6 / 12 / 20；桌面分组和图标会自动避开侧栏这一列。快速连续切换时窗口立即出来，不再等动画落地。修复 QQ 等关闭到托盘的应用被收进侧栏后再也打不开的问题。另含：程序坞标签与窗口预览改进、单实例接管、应用抽屉和 GPU 神奇效果。",
-    "en": "Stage Manager holds several apps (1-4 seats in the Dock menu's Stage Manager settings, 3 by default; 1 keeps swap-on-click). A click brings a card up and only the app used longest ago steps back; Ctrl+click shows only it, Shift+click joins. A Liquid Glass stage bar shows the apps up, the seats and who steps back next. The strip no longer scrolls (older apps wait as icons; list 6, 12 or 20) and desktop items keep clear of it. Quick switching brings windows up at once. Fixed tray apps such as QQ not reopening after being tucked away. Also: Dock label and preview fixes, app drawer, GPU Genie.",
-    "tw": "幕前調度大更新：舞台可以同時放多個應用程式（程式塢右鍵「幕前調度設定」裡選 1–4 個，預設 3 個；選 1 個與以前一樣按一下即換台）。按一下卡片就上台，舞台滿了只讓最久沒用的那一個退回側欄；Ctrl+按一下只看它，Shift+按一下加入不擠。頂部舞台欄採用桌面的液態玻璃，顯示台上的應用程式、已用席位和下一個讓位的應用程式，可按一下切換、× 送回側欄、右鍵鎖成組合或拆開。側欄不再捲動：最近的是大卡片，其餘進圖示架，側欄應用程式數可選 6 / 12 / 20；桌面分組和圖示會自動避開側欄這一欄。快速連續切換時視窗立即出現，不再等動畫落地。修復 QQ 等關閉到系統匣的應用程式被收進側欄後再也打不開的問題。另含：程式塢標籤與視窗預覽改進、單一執行個體接管、應用程式抽屜和 GPU 神奇效果。"
-   }
+  "description": {
+    "zh": "将桌面文件分组并以磁贴展示，提供 AI 收纳、桌面体检与外观设置。公开测试版，建议先在非关键桌面测试。Pulse 1.0.60 支持基础桌面功能；工作台、托盘、搜索与 Shell 菜单增强依赖更新的主程序，旧版会降级。",
+    "en": "Groups desktop files and displays tiles, with AI organization, health checks and appearance settings. Public test. Pulse 1.0.60 supports core desktop features; workbench, tray, search and Shell-menu enhancements require a newer host and degrade on older hosts."
   },
-  {
-   "version": "1.0.23",
-   "released": "2026-11-30",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "376cdb26f5a9c1485a7757d6d4b4677fa1db2935446b3e40dc301485c44dc652",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.23/pulse.desktop-1.0.23.pulse-ext",
-    "size": 3465756,
-    "sha256": "3bbb22cd6b97a6387b5b59e4df1fc14d7910d9160fa070a2ab8db3db00a81336"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.23/pulse.desktop-1.0.23.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "88c743c4ad473099debd3671fc133dfdef86737e39951386bf78897c4c7b8bc5"
-   },
-   "notes": {
-    "zh": "修复三个问题：从 Dock 或桌面激活一个最小化的最大化窗口（如 GTJ2026）时，窗口闪一下后变成小窗口——原来连发了两次“还原”，第二次把刚恢复最大化的窗口又还原成普通大小，现在只发一次。网格里的文件“复制 / 剪切”放进剪贴板的只是路径文字，资源管理器里粘贴不出来；现在和资源管理器一样复制文件本身，并支持 Ctrl+C / Ctrl+X（“复制路径”和 Ctrl+Shift+C 仍复制文字）。网格里的文件夹没有悬停预览；现在文件夹和文件一样有悬停预览，空格 / 快速查看也会在 Pulse 预览中显示文件夹内容。",
-    "en": "Activating a minimized maximized window (e.g. GTJ2026) no longer drops it to a small window: only one restore request is sent now. Copy / Cut on grid items now put the files themselves on the clipboard, so Explorer can paste them; Ctrl+C / Ctrl+X added (Copy path and Ctrl+Shift+C still copy text). Grid folders now get hover preview, and Space / Quick Look shows their contents in Pulse's preview.",
-    "tw": "修復三個問題：從 Dock 或桌面啟用一個最小化的最大化視窗（如 GTJ2026）時，視窗閃一下後變成小視窗——原本連送兩次「還原」，第二次把剛恢復最大化的視窗又還原成一般大小，現在只送一次。格狀檢視中的檔案「複製 / 剪下」放進剪貼簿的只是路徑文字，檔案總管裡貼不出來；現在和檔案總管一樣複製檔案本身，並支援 Ctrl+C / Ctrl+X（「複製路徑」與 Ctrl+Shift+C 仍複製文字）。格狀檢視中的資料夾沒有懸停預覽；現在資料夾和檔案一樣有懸停預覽，空白鍵 / 快速查看也會在 Pulse 預覽中顯示資料夾內容。"
-   }
+  "category": "tools",
+  "icon": {
+    "glyph": "puzzle",
+    "color": "#2563EB"
   },
-  {
-   "version": "1.0.22",
-   "released": "2026-11-30",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "af7376fa7624d8426043d2ed1c0ebe75839373b54a005dcdb9956f05f720501e",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.22/pulse.desktop-1.0.22.pulse-ext",
-    "size": 3464657,
-    "sha256": "2c4cbc7c4c55ff86b0ae100b1a64f6998e50cdcdc4bcf1c2f35b5ee46d948695"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.22/pulse.desktop-1.0.22.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "70b4628c63065afe15f2f93e4d65c7afda04c7be296e066c0dbf55f42b1b3ac8"
-   },
-   "notes": {
-    "zh": "修复 Dock 图标悬停提示的阴影：原来是一块向下偏移的硬边深色圆角矩形，在浅色壁纸上像一条灰色的底边；箭头与气泡分开绘制，接缝处多一道深色线、描边横穿箭头。现在气泡和箭头合成一个整体形状，只填充一次、描边沿箭头走，阴影改为向外渐隐的柔和投影。",
-    "en": "Fixed the Dock tooltip shadow. It was a hard-edged dark slab offset downward, which read as a grey bottom band on light wallpapers; the pointer was filled separately, leaving a dark seam and a hairline across it. The bubble and pointer are now one shape, filled once with the outline following the pointer, over a soft shadow that fades outward.",
-    "tw": "修復 Dock 圖示懸停提示的陰影：原本是一塊向下偏移的硬邊深色圓角矩形，在淺色桌布上像一條灰色底邊；箭頭與氣泡分開繪製，接縫處多一道深色線、描邊橫穿箭頭。現在氣泡與箭頭合成一個整體形狀，只填充一次、描邊沿箭頭走，陰影改為向外漸隱的柔和投影。"
-   }
-  },
-  {
-   "version": "1.0.21",
-   "released": "2026-11-30",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "1e0f41d3e0065af9996b968e6cf0debd57c9ce9e27cde184ff2c44d7e8c56ea6",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.21/pulse.desktop-1.0.21.pulse-ext",
-    "size": 3464503,
-    "sha256": "9ee127e00eade6a6cb6cd21334360a3fd0255ca8549727d1ac5ea93bbcdbddc1"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.21/pulse.desktop-1.0.21.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "5b50624a0ada2f6dbb64f4945ef6d29e0229428e193fe0459662fa0312d3fc19"
-   },
-   "notes": {
-    "zh": "Dock 大更新：新增叠放（Stacks）、神奇效果最小化动画、悬停实时窗口预览、弹簧文件夹（拖文件悬停自动展开，可移动或复制）、把文件拖到 Dock 应用上直接打开、滚轮切换应用窗口，并改用 macOS 风格圆角方形图标；新增液态玻璃卡片材质与视频壁纸；分组支持 Ctrl+Shift+G 新建、拖放到指定位置、锁定、悬停展开已收起分组、Ctrl+F 筛选，以及每日自动布局快照；新增“只显示小组件”模式，设置页改为模式卡片与行图标。修复液态玻璃跟随动态壁纸时实时画面被丢弃、背景停止刷新的问题。",
-    "en": "Big Dock update: Stacks, genie minimize, live window previews on hover, spring-loaded folders (move or copy), drop files on a Dock app to open them, scroll to cycle an app's windows, and macOS-style squircle icons. Adds the Liquid Glass card material and video wallpapers. Groups: Ctrl+Shift+G to create, drop to an exact spot, lock, hover to expand rolled-up groups, Ctrl+F filter, daily layout snapshots. New widgets-only mode; settings use mode cards and row icons. Fixed Liquid Glass over live wallpapers dropping frames so the backdrop stopped updating.",
-    "tw": "Dock 大更新：新增堆疊（Stacks）、神奇效果最小化動畫、懸停即時視窗預覽、彈簧資料夾（拖曳檔案懸停自動展開，可移動或複製）、把檔案拖到 Dock 應用程式上直接開啟、滾輪切換應用程式視窗，並改用 macOS 風格圓角方形圖示；新增液態玻璃卡片材質與影片桌布；群組支援 Ctrl+Shift+G 新建、拖放到指定位置、鎖定、懸停展開已收合群組、Ctrl+F 篩選，以及每日自動版面快照；新增「只顯示小工具」模式，設定頁改為模式卡片與列圖示。修復液態玻璃跟隨動態桌布時即時畫面被丟棄、背景停止更新的問題。"
-   }
-  },
-  {
-   "version": "1.0.20",
-   "released": "2026-11-16",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "9e3f7e76fa88f29f4a9d57e94129947b69d069aacf8d26b0b1c80d67738183fa",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.20/pulse.desktop-1.0.20.pulse-ext",
-    "size": 2172909,
-    "sha256": "769fc767deb5ae6918556cdd162111e1f3d7ef6cd7fa58db7061744dcc143537"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.20/pulse.desktop-1.0.20.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "f3bef45a384ba7aaece33e17dd30711e48e2a2b736745f312aab268212205204"
-   },
-   "notes": {
-    "zh": "修复 Windows 10 下桌面整理无法开启、严重卡顿及原生桌面图标不隐藏的问题：支持已绑定线程下的次级 DirectComposition 建层与 SwapChain 回退，禁用 Win10 不支持的全屏 HostBackdropBrush 并改用预烘焙模糊壁纸亚克力，优化悬停局部脏区裁剪减少整屏重绘，完善 Win10 桌面图标显隐接管与字体回退。",
-    "en": "Fixed Windows 10 Desktop Organizer failing to enable, lagging, and not hiding native desktop icons: added composition-only DirectComposition fallback and SwapChain fallback, disabled unsupported Win10 full-screen HostBackdropBrush in favor of pre-baked blurred wallpaper Acrylic, added per-dirty-rect clip culling and targeted hover invalidation, and improved Win10 desktop icon hiding and font fallback.",
-    "tw": "修復 Windows 10 下桌面整理無法開啟、嚴重卡頓及原生桌面圖示不隱藏的問題：支援已綁定執行緒下的次級 DirectComposition 建層與 SwapChain 回退，停用 Win10 不支援的全螢幕 HostBackdropBrush 並改用預烘焙模糊桌布壓克力，最佳化懸停局部髒區裁剪以減少整螢幕重繪，完善 Win10 桌面圖示顯隱接管與字型回退。"
-   }
-  },
-  {
-   "version": "1.0.19",
-   "released": "2026-11-16",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "0363428fd8591dd0b33ba40fd42f1e6bbbe459636c1ff6f9d918f6ac648319c5",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.19/pulse.desktop-1.0.19.pulse-ext",
-    "size": 2168528,
-    "sha256": "c00fcc704683642c0a7f286bd977f631f73f0f6f950d04903f16335b76adeff0"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.19/pulse.desktop-1.0.19.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "ab2e47adb1343b54722872f02e656e8e8d582be96f740a8bd877b9c921b66e91"
-   },
-   "notes": {
-    "zh": "优化桌面原生图标视图接管与恢复机制（按确切 ListView 句柄异步隐藏与恢复，避免改动系统「显示桌面图标」开关，并在崩溃/禁用/退出时自动恢复）；修复隐藏磁贴标题栏后的点击命中与布局高度计算，减少悬停重绘区域。",
-    "en": "Improved native desktop icon view takeover and recovery (asynchronously hiding and restoring the exact owned SysListView32 handle without altering Explorer's Show Desktop Icons toggle); fixed hidden tile title hit-testing and spacing, and reduced hover invalidation area.",
-    "tw": "最佳化桌面原生圖示檢視接管與復原機制（依確切 ListView 控制代碼非同步隱藏與復原，避免更動系統「顯示桌面圖示」開關，並在當機/停用/結束時自動復原）；修復隱藏磚塊標題列後的點擊命中與版面高度計算，減少懸停重繪區域。"
-   }
-  },
-  {
-   "version": "1.0.18",
-   "released": "2026-11-16",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "507b4f08ff9c373107a858a93d802fdfea678e5e3da111a0f5537bee4cbf97b9",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.18/pulse.desktop-1.0.18.pulse-ext",
-    "size": 2167921,
-    "sha256": "09e547f24638d2f13241a2fe45d3a4629533bd8ac915237dd4cdbf64d2929b25"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.18/pulse.desktop-1.0.18.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "5b5099164d77ff4c6ae101c32d5630896add7c9475ead499cd8f2d5d81df3e54"
-   },
-   "notes": {
-    "zh": "修复桌面右键菜单中「桌面整理设置」点击无反应的问题，支持直接激活并打开 Pulse 的扩展/桌面整理设置页；将桌面整理默认外观调整为「亚克力」窗口效果与「60%」不透明度。",
-    "en": "Fixed the Desktop Organizer Settings entry in the desktop context menu doing nothing by routing it directly to Pulse's extension settings page and granting foreground activation; updated the default Desktop Organizer appearance to Acrylic with 60% opacity.",
-    "tw": "修復桌面右鍵選單中「桌面整理設定」點擊無反應的問題，支援直接啟用並開啟 Pulse 的擴充功能/桌面整理設定頁；將桌面整理預設外觀調整為「壓克力」視窗效果與「60%」不透明度。"
-   }
-  },
-  {
-   "version": "1.0.17",
-   "released": "2026-11-16",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "1f81a87f5fe5de8b2a1c47d2b32e3f792fe6129478873693bd462071236a9373",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.17/pulse.desktop-1.0.17.pulse-ext",
-    "size": 2166757,
-    "sha256": "681656bcc771e26aadb3d0ca6997450e7dff1c931101d5f72e425b7ddb63e442"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.17/pulse.desktop-1.0.17.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "5f39a9243e8e6059cfc964a1db33561d1178cf554f1df9502a8b32bae2e33c11"
-   },
-   "notes": {
-    "zh": "修复升级安装或退出 Pulse 时从桌面磁贴启动的外部应用（如 QQ）被连带终止的问题；解锁磁贴全桌面自由拖动摆放、边缘磁性吸附与底边/右边/右下角任意宽高自由缩放（含实时双向缩放光标与尺寸提示），分组卡片与散落图标改为按实际磁贴位置智能避让；优化照片磁贴居中裁剪及下载/最近使用/固定文件夹/日历/天气随高度动态扩容。",
-    "en": "Fixed external apps launched from desktop tiles (such as QQ) being terminated when upgrading or exiting Pulse; unlocked full-desktop free tile placement with magnetic edge snapping and arbitrary width/height resizing from edges/corner (with live cursors and pixel size pills) plus per-tile group and loose-icon avoidance; improved aspect-fill cropping on Photos and height-adaptive rows in Downloads, Recent, Pinned Folder, Calendar, and Weather.",
-    "tw": "修復升級安裝或結束 Pulse 時從桌面磁貼啟動的外部應用（如 QQ）被連帶終止的問題；解鎖磁貼全桌面自由拖動擺放、邊緣磁性吸附與底邊/右邊/右下角任意寬高自由縮放（含即時雙向縮放游標與尺寸提示），分組卡片與散落圖示改為按實際磁貼位置智慧避讓；最佳化相片磁貼置中裁切及下載/最近使用/固定資料夾/行事曆/天氣隨高度動態擴容。"
-   }
-  },
-  {
-   "version": "1.0.16",
-   "released": "2026-11-16",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "e2a3e4da81aafdbb41f48354782934a70dc4b8d193e96cea0ebd6385adb1455a",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.16/pulse.desktop-1.0.16.pulse-ext",
-    "size": 1294819,
-    "sha256": "d59e6f401d659589547ed67e7b78a170936a01efe0891c523c4201f8b5a84125"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.16/pulse.desktop-1.0.16.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "4c67a67532e0ac92cfb9d835b3752bb85684b6b27372472ad5db87039b432f35"
-   },
-   "notes": {
-    "zh": "小组件全面打磨：天气、日历、系统、时钟、磁盘点击打开详情卡片（逐小时曲线与未来 6 天、农历与节日月历、实时仪表、世界时钟、分区用量）；小组件开放更多尺寸（2×1、4×1 速览条，4×4 待办等）；照片支持自选文件夹、轮播间隔与随机顺序；叠放可点圆点和箭头切换，拖到组件上即可叠放；卡片按压回弹、应用图标单独按压反馈，启动应用不再卡住桌面；全新绘制的小组件图标；所有弹窗按钮统一为 Pulse 原生样式；便笺六种颜色；修复菜单与小组件库圆角、滚轮在磁贴上失效等问题。",
-    "en": "Widget polish: weather, calendar, system, clock and drive open detail cards (hourly curve, 6-day outlook, lunar month view, live meters, world clock, drive usage); more widget sizes including 2x1/4x1 glance strips; photos take your own folder, interval and shuffle; stacks switch by dots and arrows, and dropping a widget on another stacks it; press feedback on cards and app icons, and app launches no longer stall the desktop; new widget icons; Pulse-style buttons in every popup; six note colours; corner and mouse-wheel fixes.",
-    "tw": "小工具全面打磨：天氣、行事曆、系統、時鐘、磁碟點擊開啟詳情卡片（逐小時曲線與未來 6 天、農曆與節日月曆、即時儀表、世界時鐘、分割區用量）；小工具開放更多尺寸（2×1、4×1 速覽條，4×4 待辦等）；照片支援自選資料夾、輪播間隔與隨機順序；疊放可點圓點和箭頭切換，拖到小工具上即可疊放；卡片按壓回彈、應用程式圖示單獨按壓回饋，啟動應用程式不再卡住桌面；全新繪製的小工具圖示；所有彈出視窗按鈕統一為 Pulse 原生樣式；便箋六種顏色；修正選單與小工具庫圓角、滾輪在磁貼上失效等問題。"
-   }
-  },
-  {
-   "version": "1.0.15",
-   "released": "2026-11-15",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "5baf565e20bff9007f3ebf8dfeb728d520fb163088936ea570cb60faf5bf276f",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.15/pulse.desktop-1.0.15.pulse-ext",
-    "size": 2106391,
-    "sha256": "7968999647e44acc84429f9f8a80c3fc1f3c802ca49aad63e89740eaa3183a62"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.15/pulse.desktop-1.0.15.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "6cb746cfc7ad72be621a89f0deeb1fe9dba2ab6a0e7efd08a8918925ab66b7d1"
-   },
-   "notes": {
-    "zh": "新增文件夹直连映射分组与分组卡片多页翻页（底部圆点与滚轮切换、末页定高）；完善天气/便笺/时钟/照片/应用/暂存区/回收站/磁盘/待办/日历桌面小组件及差异化右键菜单；接入 Pulse 原生 EditHost + LumaText 输入与 Fluent 编辑菜单（修复光标闪烁与中文输入法定位）；优化 Mica/亚克力圆角与雪花噪点质感、主界面标签联动及内存占用。",
-    "en": "Added folder-mapped group cards and multi-page group pagination (footer dots and wheel switching with constant card height); completed desktop widgets (weather, notes, clock, photos, apps, stash, recycle bin, drive, todo, calendar) with tailored context menus; wired Pulse native EditHost + LumaText input and Fluent edit menus for blinking caret and CJK IME positioning; refined Mica/Acrylic corners, noise grain, tab sync, and memory usage.",
-    "tw": "新增資料夾直連映射分組與分組卡片多頁翻頁（底部圓點與滾輪切換、末頁定高）；完善天氣/便箋/時鐘/照片/應用/暫存區/資源回收筒/磁碟/待辦/行事曆桌面小工具及差異化右鍵選單；接入 Pulse 原生 EditHost + LumaText 輸入與 Fluent 編輯選單（修正游標閃爍與中文輸入法定位）；最佳化 Mica/壓克力圓角與雪花噪點質感、主介面分頁聯動及記憶體佔用。"
-   }
-  },
-  {
-   "version": "1.0.0",
-   "released": "2026-11-14",
-   "minPulse": "1.0.60",
-   "sdkPreview": 3,
-   "manifestSha256": "84dea1444525e0bf15c333fc401b498084a6e15a35dc7cc4841fa84926f20e48",
-   "resources": [
-    "settings.own",
-    "files.readDirectory",
-    "files.watchDirectory",
-    "files.open",
-    "operations.own",
-    "files.transferToDirectory",
-    "files.transferFromDirectory"
-   ],
-   "package": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.0/pulse.desktop-1.0.0.pulse-ext",
-    "size": 790654,
-    "sha256": "f148df17a9cc51092bc79aef9382191eb5b0d5d38f7df575da3d832b55ea8892"
-   },
-   "signature": {
-    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.0/pulse.desktop-1.0.0.pulse-ext.sig.json",
-    "size": 930,
-    "sha256": "66be46191c636eff09f9b537f42c4d8601b5c53f7c8730d613390be9ee3f5d5d"
-   },
-   "notes": {
-    "zh": "首个公开测试版：桌面分组、文件磁贴、AI收纳及桌面外观设置。",
-    "en": "First public test: desktop groups, file tiles, AI organization and desktop appearance settings."
-   }
-  }
- ]
+  "license": "MIT",
+  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.25",
+  "versions": [
+    {
+      "version": "1.0.26",
+      "released": "2026-12-08",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "99a2e5d92bece33928696ff4a5dc879b5d058897b244a7385a9fcd5507946ac5",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.26/pulse.desktop-1.0.26.pulse-ext",
+        "size": 4299251,
+        "sha256": "b9e64c012e483bad2a08066ee77ffacd048734e2d048c2af852a90b1a2c612ec"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.26/pulse.desktop-1.0.26.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "dd114d5bf9e243b6aabc00228c268482ecf6c16f13b340d5d4b52e8d94ecb2d2"
+      },
+      "notes": {
+        "zh": "程序坞：右键应用显示跳转列表（最近文件、常用任务）；新增「强制退出」（会先说明未保存内容和后台进程）和「关闭所有窗口」；正在发声的应用可用滚轮调音量，Ctrl+单击静音，音量面板新增「应用」分区。通知显示真实内容，微信、飞书按会话显示未读和摘要（免打扰的不提醒）。多显示器：程序坞可跟随鼠标所在屏、仅主屏、固定到某块屏或所有屏幕，拔掉显示器自动回到主屏、接回后恢复。快捷键：Win+1…9 打开或切换程序坞上的应用，单按 Win 时自动隐藏的程序坞随开始菜单一起出现（可在设置里关闭）。",
+        "en": "Dock: jump lists on right-click; Force Quit (it names the unsaved work and background processes) and Close All Windows; scroll on a playing app for its volume, Ctrl+click to mute, and an Apps section in the volume panel. Notifications show their content; WeChat and Feishu show unread chats with a summary (muted ones stay quiet). Displays: the Dock follows the pointer, stays on the main display, sticks to one or shows on all, and comes back when a display returns. Win+1…9 opens or switches to Dock apps; the auto-hidden Dock comes up with the Start menu (optional).",
+        "tw": "程式塢：右鍵應用程式顯示跳躍清單；新增「強制結束」（會先說明未儲存內容和背景處理程序）和「關閉所有視窗」；正在發聲的應用程式可用滾輪調音量，Ctrl+按一下靜音，音量面板新增「應用程式」區段。通知顯示實際內容，微信、飛書按對話顯示未讀和摘要（勿擾的不提醒）。多顯示器：程式塢可跟隨滑鼠所在螢幕、僅主螢幕、固定到某個螢幕或所有螢幕，拔除顯示器自動回到主螢幕、接回後還原。快速鍵：Win+1…9 開啟或切換程式塢上的應用程式，單按 Win 時自動隱藏的程式塢隨開始功能表一起出現（可在設定中關閉）。"
+      }
+    },
+    {
+      "version": "1.0.25",
+      "released": "2026-12-08",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "69d43f80c322bd854738a704e8c56f0f963f0b612575f97c317a703d60c2eb2a",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.25/pulse.desktop-1.0.25.pulse-ext",
+        "size": 3926033,
+        "sha256": "1dff6fee16ae503ed0ef98f0e29811e312789518a1569f298da44b758494db6f"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.25/pulse.desktop-1.0.25.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "1ce508a55ffdcb94c4b649c5627c9f1dfa0d1385d26d6fa6b3f94cfe0308dd70"
+      },
+      "notes": {
+        "zh": "全屏应用时从屏幕边缘唤出的程序坞恢复液态玻璃材质，并有滑入滑出、悬停放大、名称提示和按下效果。应用程序抽屉会记住上次的应用列表和图标，插件更新或重启后打开不再重新扫描、逐个加载图标。台前调度卡片下不再显示「上台 · xx 让位」提示。",
+        "en": "The Dock called up at the screen edge over a fullscreen app has its Liquid Glass back, with the slide, magnification, name tips and press. The app drawer keeps its apps and icons, so after an update or restart it opens at once instead of scanning and loading every icon again. Stage Manager cards no longer show the \"comes up / steps back\" line.",
+        "tw": "全螢幕應用程式時從螢幕邊緣喚出的程式塢恢復液態玻璃材質，並有滑入滑出、懸停放大、名稱提示和按下效果。應用程式抽屜會記住上次的應用程式清單和圖示，外掛程式更新或重新啟動後開啟不再重新掃描、逐一載入圖示。幕前調度卡片下不再顯示「上台 · xx 讓位」提示。"
+      }
+    },
+    {
+      "version": "1.0.24",
+      "released": "2026-12-08",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "14cabcd63dff3b2cfd743bd0e39ff4bcdf45a2cda2cc0f16342bdf62510c696f",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.24/pulse.desktop-1.0.24.pulse-ext",
+        "size": 3908161,
+        "sha256": "91d9bd89eacbe47664b58b57d980ec67f0e227a073595590dbcafc29d30a9161"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.24/pulse.desktop-1.0.24.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "5b43e7f279c029571f93f8d766d501b3e99fe5182097dbd1a725c88a13f84545"
+      },
+      "notes": {
+        "zh": "台前调度大更新：舞台可以同时放多个应用（程序坞右键「台前调度设置」里选 1–4 个，默认 3 个；选 1 个与以前一样单击即换台）。单击卡片就上台，舞台满了只让最久没用的那一个退回侧栏；Ctrl+单击只看它，Shift+单击加入不挤。顶部舞台栏用桌面的液态玻璃，显示台上的应用、已用席位和下一个让位的应用，可单击切换、× 送回侧栏、右键锁成组合或拆开。侧栏不再滚动：最近的是大卡片，其余进图标架，侧栏应用数可选 6 / 12 / 20；桌面分组和图标会自动避开侧栏这一列。快速连续切换时窗口立即出来，不再等动画落地。修复 QQ 等关闭到托盘的应用被收进侧栏后再也打不开的问题。另含：程序坞标签与窗口预览改进、单实例接管、应用抽屉和 GPU 神奇效果。",
+        "en": "Stage Manager holds several apps (1-4 seats in the Dock menu's Stage Manager settings, 3 by default; 1 keeps swap-on-click). A click brings a card up and only the app used longest ago steps back; Ctrl+click shows only it, Shift+click joins. A Liquid Glass stage bar shows the apps up, the seats and who steps back next. The strip no longer scrolls (older apps wait as icons; list 6, 12 or 20) and desktop items keep clear of it. Quick switching brings windows up at once. Fixed tray apps such as QQ not reopening after being tucked away. Also: Dock label and preview fixes, app drawer, GPU Genie.",
+        "tw": "幕前調度大更新：舞台可以同時放多個應用程式（程式塢右鍵「幕前調度設定」裡選 1–4 個，預設 3 個；選 1 個與以前一樣按一下即換台）。按一下卡片就上台，舞台滿了只讓最久沒用的那一個退回側欄；Ctrl+按一下只看它，Shift+按一下加入不擠。頂部舞台欄採用桌面的液態玻璃，顯示台上的應用程式、已用席位和下一個讓位的應用程式，可按一下切換、× 送回側欄、右鍵鎖成組合或拆開。側欄不再捲動：最近的是大卡片，其餘進圖示架，側欄應用程式數可選 6 / 12 / 20；桌面分組和圖示會自動避開側欄這一欄。快速連續切換時視窗立即出現，不再等動畫落地。修復 QQ 等關閉到系統匣的應用程式被收進側欄後再也打不開的問題。另含：程式塢標籤與視窗預覽改進、單一執行個體接管、應用程式抽屜和 GPU 神奇效果。"
+      }
+    },
+    {
+      "version": "1.0.23",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "376cdb26f5a9c1485a7757d6d4b4677fa1db2935446b3e40dc301485c44dc652",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.23/pulse.desktop-1.0.23.pulse-ext",
+        "size": 3465756,
+        "sha256": "3bbb22cd6b97a6387b5b59e4df1fc14d7910d9160fa070a2ab8db3db00a81336"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.23/pulse.desktop-1.0.23.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "88c743c4ad473099debd3671fc133dfdef86737e39951386bf78897c4c7b8bc5"
+      },
+      "notes": {
+        "zh": "修复三个问题：从 Dock 或桌面激活一个最小化的最大化窗口（如 GTJ2026）时，窗口闪一下后变成小窗口——原来连发了两次“还原”，第二次把刚恢复最大化的窗口又还原成普通大小，现在只发一次。网格里的文件“复制 / 剪切”放进剪贴板的只是路径文字，资源管理器里粘贴不出来；现在和资源管理器一样复制文件本身，并支持 Ctrl+C / Ctrl+X（“复制路径”和 Ctrl+Shift+C 仍复制文字）。网格里的文件夹没有悬停预览；现在文件夹和文件一样有悬停预览，空格 / 快速查看也会在 Pulse 预览中显示文件夹内容。",
+        "en": "Activating a minimized maximized window (e.g. GTJ2026) no longer drops it to a small window: only one restore request is sent now. Copy / Cut on grid items now put the files themselves on the clipboard, so Explorer can paste them; Ctrl+C / Ctrl+X added (Copy path and Ctrl+Shift+C still copy text). Grid folders now get hover preview, and Space / Quick Look shows their contents in Pulse's preview.",
+        "tw": "修復三個問題：從 Dock 或桌面啟用一個最小化的最大化視窗（如 GTJ2026）時，視窗閃一下後變成小視窗——原本連送兩次「還原」，第二次把剛恢復最大化的視窗又還原成一般大小，現在只送一次。格狀檢視中的檔案「複製 / 剪下」放進剪貼簿的只是路徑文字，檔案總管裡貼不出來；現在和檔案總管一樣複製檔案本身，並支援 Ctrl+C / Ctrl+X（「複製路徑」與 Ctrl+Shift+C 仍複製文字）。格狀檢視中的資料夾沒有懸停預覽；現在資料夾和檔案一樣有懸停預覽，空白鍵 / 快速查看也會在 Pulse 預覽中顯示資料夾內容。"
+      }
+    },
+    {
+      "version": "1.0.22",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "af7376fa7624d8426043d2ed1c0ebe75839373b54a005dcdb9956f05f720501e",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.22/pulse.desktop-1.0.22.pulse-ext",
+        "size": 3464657,
+        "sha256": "2c4cbc7c4c55ff86b0ae100b1a64f6998e50cdcdc4bcf1c2f35b5ee46d948695"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.22/pulse.desktop-1.0.22.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "70b4628c63065afe15f2f93e4d65c7afda04c7be296e066c0dbf55f42b1b3ac8"
+      },
+      "notes": {
+        "zh": "修复 Dock 图标悬停提示的阴影：原来是一块向下偏移的硬边深色圆角矩形，在浅色壁纸上像一条灰色的底边；箭头与气泡分开绘制，接缝处多一道深色线、描边横穿箭头。现在气泡和箭头合成一个整体形状，只填充一次、描边沿箭头走，阴影改为向外渐隐的柔和投影。",
+        "en": "Fixed the Dock tooltip shadow. It was a hard-edged dark slab offset downward, which read as a grey bottom band on light wallpapers; the pointer was filled separately, leaving a dark seam and a hairline across it. The bubble and pointer are now one shape, filled once with the outline following the pointer, over a soft shadow that fades outward.",
+        "tw": "修復 Dock 圖示懸停提示的陰影：原本是一塊向下偏移的硬邊深色圓角矩形，在淺色桌布上像一條灰色底邊；箭頭與氣泡分開繪製，接縫處多一道深色線、描邊橫穿箭頭。現在氣泡與箭頭合成一個整體形狀，只填充一次、描邊沿箭頭走，陰影改為向外漸隱的柔和投影。"
+      }
+    },
+    {
+      "version": "1.0.21",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "1e0f41d3e0065af9996b968e6cf0debd57c9ce9e27cde184ff2c44d7e8c56ea6",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.21/pulse.desktop-1.0.21.pulse-ext",
+        "size": 3464503,
+        "sha256": "9ee127e00eade6a6cb6cd21334360a3fd0255ca8549727d1ac5ea93bbcdbddc1"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.21/pulse.desktop-1.0.21.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "5b50624a0ada2f6dbb64f4945ef6d29e0229428e193fe0459662fa0312d3fc19"
+      },
+      "notes": {
+        "zh": "Dock 大更新：新增叠放（Stacks）、神奇效果最小化动画、悬停实时窗口预览、弹簧文件夹（拖文件悬停自动展开，可移动或复制）、把文件拖到 Dock 应用上直接打开、滚轮切换应用窗口，并改用 macOS 风格圆角方形图标；新增液态玻璃卡片材质与视频壁纸；分组支持 Ctrl+Shift+G 新建、拖放到指定位置、锁定、悬停展开已收起分组、Ctrl+F 筛选，以及每日自动布局快照；新增“只显示小组件”模式，设置页改为模式卡片与行图标。修复液态玻璃跟随动态壁纸时实时画面被丢弃、背景停止刷新的问题。",
+        "en": "Big Dock update: Stacks, genie minimize, live window previews on hover, spring-loaded folders (move or copy), drop files on a Dock app to open them, scroll to cycle an app's windows, and macOS-style squircle icons. Adds the Liquid Glass card material and video wallpapers. Groups: Ctrl+Shift+G to create, drop to an exact spot, lock, hover to expand rolled-up groups, Ctrl+F filter, daily layout snapshots. New widgets-only mode; settings use mode cards and row icons. Fixed Liquid Glass over live wallpapers dropping frames so the backdrop stopped updating.",
+        "tw": "Dock 大更新：新增堆疊（Stacks）、神奇效果最小化動畫、懸停即時視窗預覽、彈簧資料夾（拖曳檔案懸停自動展開，可移動或複製）、把檔案拖到 Dock 應用程式上直接開啟、滾輪切換應用程式視窗，並改用 macOS 風格圓角方形圖示；新增液態玻璃卡片材質與影片桌布；群組支援 Ctrl+Shift+G 新建、拖放到指定位置、鎖定、懸停展開已收合群組、Ctrl+F 篩選，以及每日自動版面快照；新增「只顯示小工具」模式，設定頁改為模式卡片與列圖示。修復液態玻璃跟隨動態桌布時即時畫面被丟棄、背景停止更新的問題。"
+      }
+    },
+    {
+      "version": "1.0.20",
+      "released": "2026-11-16",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "9e3f7e76fa88f29f4a9d57e94129947b69d069aacf8d26b0b1c80d67738183fa",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.20/pulse.desktop-1.0.20.pulse-ext",
+        "size": 2172909,
+        "sha256": "769fc767deb5ae6918556cdd162111e1f3d7ef6cd7fa58db7061744dcc143537"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.20/pulse.desktop-1.0.20.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "f3bef45a384ba7aaece33e17dd30711e48e2a2b736745f312aab268212205204"
+      },
+      "notes": {
+        "zh": "修复 Windows 10 下桌面整理无法开启、严重卡顿及原生桌面图标不隐藏的问题：支持已绑定线程下的次级 DirectComposition 建层与 SwapChain 回退，禁用 Win10 不支持的全屏 HostBackdropBrush 并改用预烘焙模糊壁纸亚克力，优化悬停局部脏区裁剪减少整屏重绘，完善 Win10 桌面图标显隐接管与字体回退。",
+        "en": "Fixed Windows 10 Desktop Organizer failing to enable, lagging, and not hiding native desktop icons: added composition-only DirectComposition fallback and SwapChain fallback, disabled unsupported Win10 full-screen HostBackdropBrush in favor of pre-baked blurred wallpaper Acrylic, added per-dirty-rect clip culling and targeted hover invalidation, and improved Win10 desktop icon hiding and font fallback.",
+        "tw": "修復 Windows 10 下桌面整理無法開啟、嚴重卡頓及原生桌面圖示不隱藏的問題：支援已綁定執行緒下的次級 DirectComposition 建層與 SwapChain 回退，停用 Win10 不支援的全螢幕 HostBackdropBrush 並改用預烘焙模糊桌布壓克力，最佳化懸停局部髒區裁剪以減少整螢幕重繪，完善 Win10 桌面圖示顯隱接管與字型回退。"
+      }
+    },
+    {
+      "version": "1.0.19",
+      "released": "2026-11-16",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "0363428fd8591dd0b33ba40fd42f1e6bbbe459636c1ff6f9d918f6ac648319c5",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.19/pulse.desktop-1.0.19.pulse-ext",
+        "size": 2168528,
+        "sha256": "c00fcc704683642c0a7f286bd977f631f73f0f6f950d04903f16335b76adeff0"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.19/pulse.desktop-1.0.19.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "ab2e47adb1343b54722872f02e656e8e8d582be96f740a8bd877b9c921b66e91"
+      },
+      "notes": {
+        "zh": "优化桌面原生图标视图接管与恢复机制（按确切 ListView 句柄异步隐藏与恢复，避免改动系统「显示桌面图标」开关，并在崩溃/禁用/退出时自动恢复）；修复隐藏磁贴标题栏后的点击命中与布局高度计算，减少悬停重绘区域。",
+        "en": "Improved native desktop icon view takeover and recovery (asynchronously hiding and restoring the exact owned SysListView32 handle without altering Explorer's Show Desktop Icons toggle); fixed hidden tile title hit-testing and spacing, and reduced hover invalidation area.",
+        "tw": "最佳化桌面原生圖示檢視接管與復原機制（依確切 ListView 控制代碼非同步隱藏與復原，避免更動系統「顯示桌面圖示」開關，並在當機/停用/結束時自動復原）；修復隱藏磚塊標題列後的點擊命中與版面高度計算，減少懸停重繪區域。"
+      }
+    },
+    {
+      "version": "1.0.18",
+      "released": "2026-11-16",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "507b4f08ff9c373107a858a93d802fdfea678e5e3da111a0f5537bee4cbf97b9",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.18/pulse.desktop-1.0.18.pulse-ext",
+        "size": 2167921,
+        "sha256": "09e547f24638d2f13241a2fe45d3a4629533bd8ac915237dd4cdbf64d2929b25"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.18/pulse.desktop-1.0.18.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "5b5099164d77ff4c6ae101c32d5630896add7c9475ead499cd8f2d5d81df3e54"
+      },
+      "notes": {
+        "zh": "修复桌面右键菜单中「桌面整理设置」点击无反应的问题，支持直接激活并打开 Pulse 的扩展/桌面整理设置页；将桌面整理默认外观调整为「亚克力」窗口效果与「60%」不透明度。",
+        "en": "Fixed the Desktop Organizer Settings entry in the desktop context menu doing nothing by routing it directly to Pulse's extension settings page and granting foreground activation; updated the default Desktop Organizer appearance to Acrylic with 60% opacity.",
+        "tw": "修復桌面右鍵選單中「桌面整理設定」點擊無反應的問題，支援直接啟用並開啟 Pulse 的擴充功能/桌面整理設定頁；將桌面整理預設外觀調整為「壓克力」視窗效果與「60%」不透明度。"
+      }
+    },
+    {
+      "version": "1.0.17",
+      "released": "2026-11-16",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "1f81a87f5fe5de8b2a1c47d2b32e3f792fe6129478873693bd462071236a9373",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.17/pulse.desktop-1.0.17.pulse-ext",
+        "size": 2166757,
+        "sha256": "681656bcc771e26aadb3d0ca6997450e7dff1c931101d5f72e425b7ddb63e442"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.17/pulse.desktop-1.0.17.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "5f39a9243e8e6059cfc964a1db33561d1178cf554f1df9502a8b32bae2e33c11"
+      },
+      "notes": {
+        "zh": "修复升级安装或退出 Pulse 时从桌面磁贴启动的外部应用（如 QQ）被连带终止的问题；解锁磁贴全桌面自由拖动摆放、边缘磁性吸附与底边/右边/右下角任意宽高自由缩放（含实时双向缩放光标与尺寸提示），分组卡片与散落图标改为按实际磁贴位置智能避让；优化照片磁贴居中裁剪及下载/最近使用/固定文件夹/日历/天气随高度动态扩容。",
+        "en": "Fixed external apps launched from desktop tiles (such as QQ) being terminated when upgrading or exiting Pulse; unlocked full-desktop free tile placement with magnetic edge snapping and arbitrary width/height resizing from edges/corner (with live cursors and pixel size pills) plus per-tile group and loose-icon avoidance; improved aspect-fill cropping on Photos and height-adaptive rows in Downloads, Recent, Pinned Folder, Calendar, and Weather.",
+        "tw": "修復升級安裝或結束 Pulse 時從桌面磁貼啟動的外部應用（如 QQ）被連帶終止的問題；解鎖磁貼全桌面自由拖動擺放、邊緣磁性吸附與底邊/右邊/右下角任意寬高自由縮放（含即時雙向縮放游標與尺寸提示），分組卡片與散落圖示改為按實際磁貼位置智慧避讓；最佳化相片磁貼置中裁切及下載/最近使用/固定資料夾/行事曆/天氣隨高度動態擴容。"
+      }
+    },
+    {
+      "version": "1.0.16",
+      "released": "2026-11-16",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "e2a3e4da81aafdbb41f48354782934a70dc4b8d193e96cea0ebd6385adb1455a",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.16/pulse.desktop-1.0.16.pulse-ext",
+        "size": 1294819,
+        "sha256": "d59e6f401d659589547ed67e7b78a170936a01efe0891c523c4201f8b5a84125"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.16/pulse.desktop-1.0.16.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "4c67a67532e0ac92cfb9d835b3752bb85684b6b27372472ad5db87039b432f35"
+      },
+      "notes": {
+        "zh": "小组件全面打磨：天气、日历、系统、时钟、磁盘点击打开详情卡片（逐小时曲线与未来 6 天、农历与节日月历、实时仪表、世界时钟、分区用量）；小组件开放更多尺寸（2×1、4×1 速览条，4×4 待办等）；照片支持自选文件夹、轮播间隔与随机顺序；叠放可点圆点和箭头切换，拖到组件上即可叠放；卡片按压回弹、应用图标单独按压反馈，启动应用不再卡住桌面；全新绘制的小组件图标；所有弹窗按钮统一为 Pulse 原生样式；便笺六种颜色；修复菜单与小组件库圆角、滚轮在磁贴上失效等问题。",
+        "en": "Widget polish: weather, calendar, system, clock and drive open detail cards (hourly curve, 6-day outlook, lunar month view, live meters, world clock, drive usage); more widget sizes including 2x1/4x1 glance strips; photos take your own folder, interval and shuffle; stacks switch by dots and arrows, and dropping a widget on another stacks it; press feedback on cards and app icons, and app launches no longer stall the desktop; new widget icons; Pulse-style buttons in every popup; six note colours; corner and mouse-wheel fixes.",
+        "tw": "小工具全面打磨：天氣、行事曆、系統、時鐘、磁碟點擊開啟詳情卡片（逐小時曲線與未來 6 天、農曆與節日月曆、即時儀表、世界時鐘、分割區用量）；小工具開放更多尺寸（2×1、4×1 速覽條，4×4 待辦等）；照片支援自選資料夾、輪播間隔與隨機順序；疊放可點圓點和箭頭切換，拖到小工具上即可疊放；卡片按壓回彈、應用程式圖示單獨按壓回饋，啟動應用程式不再卡住桌面；全新繪製的小工具圖示；所有彈出視窗按鈕統一為 Pulse 原生樣式；便箋六種顏色；修正選單與小工具庫圓角、滾輪在磁貼上失效等問題。"
+      }
+    },
+    {
+      "version": "1.0.15",
+      "released": "2026-11-15",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "5baf565e20bff9007f3ebf8dfeb728d520fb163088936ea570cb60faf5bf276f",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.15/pulse.desktop-1.0.15.pulse-ext",
+        "size": 2106391,
+        "sha256": "7968999647e44acc84429f9f8a80c3fc1f3c802ca49aad63e89740eaa3183a62"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.15/pulse.desktop-1.0.15.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "6cb746cfc7ad72be621a89f0deeb1fe9dba2ab6a0e7efd08a8918925ab66b7d1"
+      },
+      "notes": {
+        "zh": "新增文件夹直连映射分组与分组卡片多页翻页（底部圆点与滚轮切换、末页定高）；完善天气/便笺/时钟/照片/应用/暂存区/回收站/磁盘/待办/日历桌面小组件及差异化右键菜单；接入 Pulse 原生 EditHost + LumaText 输入与 Fluent 编辑菜单（修复光标闪烁与中文输入法定位）；优化 Mica/亚克力圆角与雪花噪点质感、主界面标签联动及内存占用。",
+        "en": "Added folder-mapped group cards and multi-page group pagination (footer dots and wheel switching with constant card height); completed desktop widgets (weather, notes, clock, photos, apps, stash, recycle bin, drive, todo, calendar) with tailored context menus; wired Pulse native EditHost + LumaText input and Fluent edit menus for blinking caret and CJK IME positioning; refined Mica/Acrylic corners, noise grain, tab sync, and memory usage.",
+        "tw": "新增資料夾直連映射分組與分組卡片多頁翻頁（底部圓點與滾輪切換、末頁定高）；完善天氣/便箋/時鐘/照片/應用/暫存區/資源回收筒/磁碟/待辦/行事曆桌面小工具及差異化右鍵選單；接入 Pulse 原生 EditHost + LumaText 輸入與 Fluent 編輯選單（修正游標閃爍與中文輸入法定位）；最佳化 Mica/壓克力圓角與雪花噪點質感、主介面分頁聯動及記憶體佔用。"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-11-14",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "84dea1444525e0bf15c333fc401b498084a6e15a35dc7cc4841fa84926f20e48",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.0/pulse.desktop-1.0.0.pulse-ext",
+        "size": 790654,
+        "sha256": "f148df17a9cc51092bc79aef9382191eb5b0d5d38f7df575da3d832b55ea8892"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.0/pulse.desktop-1.0.0.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "66be46191c636eff09f9b537f42c4d8601b5c53f7c8730d613390be9ee3f5d5d"
+      },
+      "notes": {
+        "zh": "首个公开测试版：桌面分组、文件磁贴、AI收纳及桌面外观设置。",
+        "en": "First public test: desktop groups, file tiles, AI organization and desktop appearance settings."
+      }
+    }
+  ]
 }
