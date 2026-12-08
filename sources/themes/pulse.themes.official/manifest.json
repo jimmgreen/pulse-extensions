@@ -3,7 +3,7 @@
   "id": "pulse.themes.official",
   "name": "Pulse 官方主题合集",
   "showcase": {
-    "version": "2.0.0",
+    "version": "2.0.1",
     "category": "theme",
     "summary": {
       "zh": "包含雾潮、燕麦、极光三套双外观官方主题，每套均自带浅/深壁纸、配套图标与窗口布局。",
@@ -33,6 +33,7 @@
           "ui_radius": 8,
           "ui_bar_height": 48,
           "row_height": 36,
+          "ui_font_scale": 90,
           "list_zebra_rows": false,
           "favorites_bar": false,
           "tray_hide_when_empty": true
@@ -59,7 +60,7 @@
           "ui_spacing": 8,
           "ui_radius": 12,
           "row_height": 40,
-          "ui_font_scale": 112,
+          "ui_font_scale": 90,
           "tray_hide_when_empty": true,
           "list_mtime_other_views": false
         }
@@ -85,6 +86,7 @@
           "ui_status_bar": false,
           "ui_radius": 4,
           "row_height": 32,
+          "ui_font_scale": 90,
           "ui_bar_height": 44
         }
       }

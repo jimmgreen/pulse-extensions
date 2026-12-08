@@ -1,6 +1,6 @@
 # Official visual package sources
 
-The manifest, SVGs, and wallpaper images under `pulse.themes.official/` are the exact bytes in the signed `pulse.themes.official-2.0.0.pulse-ext` release archive.
+The manifest, SVGs, and wallpaper images under `pulse.themes.official/` are the exact bytes in the signed `pulse.themes.official-2.0.1.pulse-ext` release archive.
 
 Version 2.0.0 consolidates and replaces the six earlier standalone packs with three redesigned dual-look themes imported from Pulse `examples/themes`:
 

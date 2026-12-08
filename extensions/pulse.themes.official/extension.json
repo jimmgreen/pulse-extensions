@@ -28,6 +28,28 @@
  ],
  "versions": [
   {
+   "version": "2.0.1",
+   "released": "2026-12-08",
+   "minPulse": "1.0.63",
+   "sdkPreview": 3,
+   "manifestSha256": "bb13d6d6afade729a5323a699953c9918cedd63c332f384e25832bce0a74c060",
+   "resources": [],
+   "package": {
+    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.themes.official-2.0.1/pulse.themes.official-2.0.1.pulse-ext",
+    "size": 744521,
+    "sha256": "2b641d6ab7a58a9a9505764a5a96655de1da7002479918ca4dc4a3ad700a3f35"
+   },
+   "signature": {
+    "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.themes.official-2.0.1/pulse.themes.official-2.0.1.pulse-ext.sig.json",
+    "size": 936,
+    "sha256": "8b1b5cc6b802feb67450b2b4db131d909d4ddbabae62e83df7b2019d8d33b40c"
+   },
+   "notes": {
+    "zh": "三套主题的界面字号默认改为 90（原来燕麦为 112，雾潮、极光沿用当前设置），文字更紧凑；更新后重新应用主题即可生效。",
+    "en": "The three themes now set the interface font size to 90 (Oat was 112; Tide and Aurora kept the current size) for tighter text. Apply the theme again after updating."
+   }
+  },
+  {
    "version": "2.0.0",
    "released": "2026-12-06",
    "minPulse": "1.0.63",
