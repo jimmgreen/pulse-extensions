@@ -21,8 +21,39 @@
     "color": "#2563EB"
   },
   "license": "MIT",
-  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.25",
+  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.27",
   "versions": [
+    {
+      "version": "1.0.27",
+      "released": "2026-12-09",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "9273ffa4b3a41a7136a17a49c11ad94638d75d36417a57ec8387b3e57297342c",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.27/pulse.desktop-1.0.27.pulse-ext",
+        "size": 4340648,
+        "sha256": "848b7bcaefaff0259c4354d8e522213ac7ab80f3a6da8f26f7d4295f12e3dd16"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.27/pulse.desktop-1.0.27.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "5cd2290de66c3cebc3773367019f5656eda7a47ae84db2f0bb63cb13614572f0"
+      },
+      "notes": {
+        "zh": "新增「流转栏」样式（新布局默认，设置 › 样式可切回 macOS 程序坞）：通栏亚克力玻璃，应用居中，液态指示器跟随指针；多窗口应用展开为窗口胶囊，悬停看单窗口大预览，Alt+` 轮换窗口；全屏时在底边停留 250 ms 即弹出。文件夹映射：在 Pulse 右键「映射到桌面格子」，跟随重命名，文件夹丢失会提示，按住 Alt 拖入即映射。程序坞：右键跳转列表，强制退出与关闭所有窗口，滚轮调应用音量、Ctrl+单击静音，红色角标可拖下来消除；通知可逐条关闭，微信只提醒真人消息，飞书显示未读和摘要，点开直接唤起已运行的应用。多显示器：跟随鼠标、仅主屏、固定某块屏或所有屏幕。Win+1…9 打开或切换应用，单按 Win 唤出自动隐藏的程序坞。",
+        "en": "New Flow Bar style, default for new layouts (Settings › Style restores the Dock): a full-width Acrylic bar, centred apps, a liquid indicator; apps with several windows unfold into capsules, Alt+` cycles them; over fullscreen apps it rises after a 250 ms rest at the bottom edge. Map folders from Pulse's right-click menu; renames are followed, missing folders flagged, Alt+drag maps. Dock: jump lists, Force Quit, Close All Windows, scroll for app volume, Ctrl+click mutes, pull a badge off to clear it; notices close one by one, WeChat alerts only for people. Multi-display modes; Win+1…9.",
+        "tw": "新增「流轉欄」樣式（新版面預設，設定 › 樣式可切回 macOS 程式塢）：通欄壓克力玻璃，應用程式置中，液態指示器跟隨指標；多視窗應用程式展開為視窗膠囊，懸停看單一視窗大預覽，Alt+` 輪換視窗；全螢幕時在底邊停留 250 ms 即彈出。資料夾對應：在 Pulse 右鍵「對應到桌面格子」，跟隨重新命名，資料夾遺失會提示，按住 Alt 拖入即對應。程式塢：右鍵跳躍清單，強制結束與關閉所有視窗，滾輪調應用程式音量、Ctrl+按一下靜音，紅色標記可拖下來清除；通知可逐條關閉，微信只提醒真人訊息，飛書顯示未讀和摘要，點開直接喚起已執行的應用程式。多顯示器：跟隨滑鼠、僅主螢幕、固定某個螢幕或所有螢幕。Win+1…9 開啟或切換應用程式，單按 Win 喚出自動隱藏的程式塢。"
+      }
+    },
     {
       "version": "1.0.26",
       "released": "2026-12-08",
