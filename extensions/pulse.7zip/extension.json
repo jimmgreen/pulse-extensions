@@ -8,13 +8,14 @@
     "tw": "7-Zip 壓縮與解壓縮"
   },
   "summary": {
-    "zh": "右键一步解压和快速压缩，支持密码、分卷、校验值和 7z、zip、rar、tar.gz 等几十种格式。",
-    "en": "One-click extract and quick compress with passwords, volumes and checksums for 7z, zip, rar, tar.gz and dozens more.",
-    "tw": "右鍵一步解壓縮和快速壓縮，支援密碼、分割、校驗值和 7z、zip、rar、tar.gz 等數十種格式。"
+    "zh": "压缩预设、密码管理、分别压缩和压缩后校验。支持智能解压、浏览加密压缩包、修复 ZIP 文件名乱码。",
+    "en": "Compression presets, password manager, batch archives, verification, smart extraction and ZIP filename repair.",
+    "tw": "壓縮預設、密碼管理、分別壓縮與壓縮後測試。支援智慧解壓縮、瀏覽加密壓縮檔與修復 ZIP 檔名亂碼。"
   },
   "description": {
-    "zh": "在扩展设置里选好解压方式（智能解压、总是放进同名文件夹或直接解压）、解压位置和默认压缩格式后，右键“解压”“快速压缩”一步完成，不再弹窗。需要密码或分卷时用“添加到压缩包…”。加密压缩包会弹出密码框，本次输入过的密码会先自动尝试。还可以测试压缩包、计算 CRC32 / SHA-1 / SHA-256。所有写入都走 Pulse 的文件操作，可撤销。引擎为官方 7-Zip 26.00。",
-    "en": "Choose how to extract (smart, always into a folder, or straight in), where, and the default compression format in the extension settings; then Extract and Quick compress finish in one click with no dialog. Use Add to archive… for passwords or volumes. Encrypted archives ask for their password, and passwords entered this session are tried first. Also tests archives and computes CRC32 / SHA-1 / SHA-256. Every write goes through Pulse file operations and can be undone. Engine: official 7-Zip 26.00."
+    "zh": "右键文件即可快速压缩或智能解压。通过“添加到压缩包…”保存常用预设，多选时可分别压缩，还可自定义分卷大小并在压缩后校验。支持直接浏览加密压缩包，可选择在解压成功后把密码保存到插件的密码管理器，由当前 Windows 账户加密保护。预设不保存密码。遇到 ZIP 文件名乱码，可先切换编码预览，再只读浏览或解压，原包保持不变。支持 7z、ZIP、RAR、tar.gz 等格式的读取与解压，以及 CRC32、SHA-1 和 SHA-256 校验。使用官方 7-Zip 26.00 引擎。",
+    "en": "Right-click to compress or extract. Open Add to archive to save presets, create one archive per item, choose split sizes and verify results. Browse encrypted archives and optionally save passwords to the extension’s password manager after successful extraction. Presets exclude passwords. For garbled ZIP names, preview another encoding, then browse read-only or extract without changing the original ZIP. Read and extract 7z, ZIP, RAR, tar.gz and other formats. Check CRC32, SHA-1 and SHA-256. Includes the official 7-Zip 26.00 engine.",
+    "tw": "按右鍵即可快速壓縮或智慧解壓縮。在「加入壓縮檔」中儲存常用預設，多選時可分別壓縮、自訂分割大小並在壓縮後測試。可直接瀏覽加密壓縮檔，並於解壓縮成功後選擇將密碼儲存到目前 Windows 帳戶的密碼管理員。預設不儲存密碼。若 ZIP 檔名出現亂碼，可先切換編碼預覽，再唯讀瀏覽或解壓縮，保留原始壓縮檔。支援讀取與解壓縮 7z、ZIP、RAR、tar.gz 等格式，以及 CRC32、SHA-1 與 SHA-256 校驗。使用官方 7-Zip 26.00 引擎。"
   },
   "category": "fileops",
   "icon": {
@@ -31,6 +32,31 @@
     "压缩"
   ],
   "versions": [
+    {
+      "version": "1.1.7",
+      "released": "2026-12-12",
+      "minPulse": "1.0.62",
+      "sdkPreview": 3,
+      "manifestSha256": "d2b164e56dcd8401f31322edf6494c402b72a5707cbf51fcdb65e821d55cd18e",
+      "resources": [
+        "settings.own"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.7/pulse.7zip-1.1.7.pulse-ext",
+        "size": 2488518,
+        "sha256": "4a39c20f3664ee22a1e8ff37f88984f1a3f871462fb10399557397b7015524f3"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.7/pulse.7zip-1.1.7.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "f18f1071a899dffe9a632c24d5972fe59b051f7e8c4724f83c3198b89b13ef6e"
+      },
+      "notes": {
+        "zh": "新增密码管理器和压缩预设。输入密码时可勾选“解压成功后保存到密码管理器”，支持直接浏览加密压缩包。多选可分别压缩，自定义分卷大小，压缩后可自动校验。右键单个 ZIP 可预览并修复文件名乱码。解压时提示缺失分卷、路径冲突和磁盘空间不足。改善压缩包创建失败时的处理。",
+        "en": "Save compression presets, browse encrypted archives and optionally save passwords after successful extraction. Create separate archives, customize split sizes and verify after compression. Preview legacy ZIP filenames before browsing or extracting. Get clearer messages for missing volumes, conflicting paths and insufficient disk space. Improved handling of archive creation failures.",
+        "tw": "新增密碼管理員與壓縮預設。可選擇於解壓縮成功後儲存密碼，支援直接瀏覽加密壓縮檔。多選可分別壓縮、自訂分割大小，壓縮後可自動測試。按右鍵選取單一 ZIP，可預覽並修復檔名亂碼。解壓縮時提示缺少的分割檔、路徑衝突及磁碟空間不足。改善建立壓縮檔失敗時的處理。"
+      }
+    },
     {
       "version": "1.1.6",
       "released": "2026-11-30",
