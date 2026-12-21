@@ -8,9 +8,9 @@
     "en": "WSL filesystem"
   },
   "summary": {
-    "zh": "从侧栏打开 WSL 发行版，双向复制文件，默认保护已有文件。",
-    "tw": "從側欄開啟 WSL 發行版，雙向複製檔案，預設保護現有檔案。",
-    "en": "Open distributions from the sidebar and copy files both ways. Existing files are protected by default."
+    "zh": "原作者 lkaiiu，由 Pulse 维护并签名。从侧栏打开发行版，双向复制文件，默认保护已有文件。",
+    "tw": "原作者 lkaiiu，由 Pulse 維護並簽章。從側欄開啟發行版，雙向複製檔案，預設保護現有檔案。",
+    "en": "Originally by lkaiiu. Maintained and signed by Pulse. Browse WSL in the sidebar and copy files both ways."
   },
   "description": {
     "zh": "基于 lkaiiu 的开源插件，由 Pulse 维护。每个发行版在侧栏单独显示，支持双向复制和虚拟磁盘识别。删除、覆盖默认关闭，可在插件设置中开启。仅保留最近一批撤销，退出后如有暂存备份请按说明处理。",
