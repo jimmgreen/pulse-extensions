@@ -13,9 +13,9 @@
     "tw": "桌面群組、專案堆疊、多螢幕版面及程式塢。"
   },
   "description": {
-    "zh": "用分组、文件磁贴和 AI 收纳整理桌面，按 Ctrl+Alt+空格速取文件。可以只整理桌面，也可以启用程序坞或流转栏，按标题查找窗口。公开测试版，建议先在非关键桌面测试。1.0.36 需要 Pulse 1.0.62 或更高版本。",
-    "en": "Organize your desktop with groups, file tiles and AI. Press Ctrl+Alt+Space to find files quickly. Keep the Windows taskbar or enable the Dock or Flow Bar and search windows by title. Public test. Try on a non-critical desktop first. Version 1.0.36 requires Pulse 1.0.62 or later.",
-    "tw": "使用群組、檔案磚和 AI 收納整理桌面，按 Ctrl+Alt+空白鍵快速尋找檔案。可只整理桌面，也可啟用程式塢或流轉欄，依標題搜尋視窗。公開測試版，建議先在非關鍵桌面測試。1.0.36 需要 Pulse 1.0.62 或更新版本。"
+    "zh": "用分组、文件磁贴和 AI 收纳整理桌面，按 Ctrl+Alt+空格速取文件。可以只整理桌面，也可以启用程序坞或流转栏，按标题查找窗口。公开测试版，建议先在非关键桌面测试。1.0.37 需要 Pulse 1.0.62 或更高版本。",
+    "en": "Organize your desktop with groups, file tiles and AI. Press Ctrl+Alt+Space to find files quickly. Keep the Windows taskbar or enable the Dock or Flow Bar and search windows by title. Public test. Try on a non-critical desktop first. Version 1.0.37 requires Pulse 1.0.62 or later.",
+    "tw": "使用群組、檔案磚和 AI 收納整理桌面，按 Ctrl+Alt+空白鍵快速尋找檔案。可只整理桌面，也可啟用程式塢或流轉欄，依標題搜尋視窗。公開測試版，建議先在非關鍵桌面測試。1.0.37 需要 Pulse 1.0.62 或更新版本。"
   },
   "category": "tools",
   "icon": {
@@ -23,8 +23,39 @@
     "color": "#2563EB"
   },
   "license": "MIT",
-  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.36",
+  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.37",
   "versions": [
+    {
+      "version": "1.0.37",
+      "released": "2026-12-22",
+      "minPulse": "1.0.62",
+      "sdkPreview": 3,
+      "manifestSha256": "09167754e2b500367e7d6dd8b50b15ec66d464aa1438fdfa4d738c1fe771fb4e",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.37/pulse.desktop-1.0.37.pulse-ext",
+        "size": 4677223,
+        "sha256": "c1cbdcb693bb1e567b448914608d168aca789cd19e7bad724ddb42b102dc960d"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.37/pulse.desktop-1.0.37.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "2476741b1a7723d3bb666222d0a99640d46021065cab82967856bdaf2427691f"
+      },
+      "notes": {
+        "zh": "桌面分组可以拉宽到 7 列以上，右键菜单也能选择更多列数。文件名根据文字所在区域的背景自动切换深浅颜色。修复按 Win+D 显示桌面时分组和图标可能消失的问题。更新后请重启 Pulse。",
+        "tw": "桌面群組可拉寬至 7 欄以上，右鍵選單也能選擇更多欄數。檔名會依文字所在區域的背景自動切換深淺色。修正按 Win+D 顯示桌面時群組和圖示可能消失的問題。更新後請重新啟動 Pulse。",
+        "en": "Resize desktop groups beyond seven columns by dragging or using the context menu. File names now switch between light and dark text based on the background behind each label. Fixed groups and icons sometimes disappearing when pressing Win+D. Restart Pulse after updating."
+      }
+    },
     {
       "version": "1.0.36",
       "released": "2026-12-20",
@@ -612,37 +643,6 @@
         "zh": "修复桌面右键菜单中「桌面整理设置」点击无反应的问题，支持直接激活并打开 Pulse 的扩展/桌面整理设置页；将桌面整理默认外观调整为「亚克力」窗口效果与「60%」不透明度。",
         "en": "Fixed the Desktop Organizer Settings entry in the desktop context menu doing nothing by routing it directly to Pulse's extension settings page and granting foreground activation; updated the default Desktop Organizer appearance to Acrylic with 60% opacity.",
         "tw": "修復桌面右鍵選單中「桌面整理設定」點擊無反應的問題，支援直接啟用並開啟 Pulse 的擴充功能/桌面整理設定頁；將桌面整理預設外觀調整為「壓克力」視窗效果與「60%」不透明度。"
-      }
-    },
-    {
-      "version": "1.0.17",
-      "released": "2026-11-16",
-      "minPulse": "1.0.60",
-      "sdkPreview": 3,
-      "manifestSha256": "1f81a87f5fe5de8b2a1c47d2b32e3f792fe6129478873693bd462071236a9373",
-      "resources": [
-        "settings.own",
-        "files.readDirectory",
-        "files.watchDirectory",
-        "files.open",
-        "operations.own",
-        "files.transferToDirectory",
-        "files.transferFromDirectory"
-      ],
-      "package": {
-        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.17/pulse.desktop-1.0.17.pulse-ext",
-        "size": 2166757,
-        "sha256": "681656bcc771e26aadb3d0ca6997450e7dff1c931101d5f72e425b7ddb63e442"
-      },
-      "signature": {
-        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.17/pulse.desktop-1.0.17.pulse-ext.sig.json",
-        "size": 930,
-        "sha256": "5f39a9243e8e6059cfc964a1db33561d1178cf554f1df9502a8b32bae2e33c11"
-      },
-      "notes": {
-        "zh": "修复升级安装或退出 Pulse 时从桌面磁贴启动的外部应用（如 QQ）被连带终止的问题；解锁磁贴全桌面自由拖动摆放、边缘磁性吸附与底边/右边/右下角任意宽高自由缩放（含实时双向缩放光标与尺寸提示），分组卡片与散落图标改为按实际磁贴位置智能避让；优化照片磁贴居中裁剪及下载/最近使用/固定文件夹/日历/天气随高度动态扩容。",
-        "en": "Fixed external apps launched from desktop tiles (such as QQ) being terminated when upgrading or exiting Pulse; unlocked full-desktop free tile placement with magnetic edge snapping and arbitrary width/height resizing from edges/corner (with live cursors and pixel size pills) plus per-tile group and loose-icon avoidance; improved aspect-fill cropping on Photos and height-adaptive rows in Downloads, Recent, Pinned Folder, Calendar, and Weather.",
-        "tw": "修復升級安裝或結束 Pulse 時從桌面磁貼啟動的外部應用（如 QQ）被連帶終止的問題；解鎖磁貼全桌面自由拖動擺放、邊緣磁性吸附與底邊/右邊/右下角任意寬高自由縮放（含即時雙向縮放游標與尺寸提示），分組卡片與散落圖示改為按實際磁貼位置智慧避讓；最佳化相片磁貼置中裁切及下載/最近使用/固定資料夾/行事曆/天氣隨高度動態擴容。"
       }
     }
   ]
