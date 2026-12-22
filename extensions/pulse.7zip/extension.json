@@ -34,6 +34,31 @@
   ],
   "versions": [
     {
+      "version": "1.1.12",
+      "released": "2026-12-22",
+      "minPulse": "1.0.62",
+      "sdkPreview": 3,
+      "manifestSha256": "6ea608731d3eef162b6de5025faeecaa39d98b6d5da4bff12b6ca1a074fa259b",
+      "resources": [
+        "settings.own"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.12/pulse.7zip-1.1.12.pulse-ext",
+        "size": 2856722,
+        "sha256": "500812c920b5a6d03903fa5f5e0fb825144e0bfe7d240bea8186268882c403f5"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.12/pulse.7zip-1.1.12.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "cf9f8bb590d4b58ecd5d0eda5135cfb890060ad8f22d442b6f837446669e925a"
+      },
+      "notes": {
+        "zh": "修复长文件名、中文路径和分卷压缩时的命名问题。分别压缩多个文件时复用本批次的工作进程，加快小文件批量压缩和压缩后校验。改进重名保护、取消清理和错误提示。更新后请重启 Pulse。",
+        "tw": "修正長檔名、中文路徑和分割壓縮的命名問題。分別壓縮多個檔案時重複使用同批次的工作處理程序，加快小型檔案的批次壓縮和壓縮後測試。改善同名檔案保護、取消後的清理和錯誤提示。更新後請重新啟動 Pulse。",
+        "en": "Fix archive naming for long filenames, Chinese paths and split volumes. Creating one archive per item now reuses workers within the batch for faster compression and verification of small files. Improve collision handling, cancellation cleanup and error messages. Restart Pulse after updating."
+      }
+    },
+    {
       "version": "1.1.11",
       "released": "2026-12-17",
       "minPulse": "1.0.62",
