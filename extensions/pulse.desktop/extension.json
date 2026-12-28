@@ -13,9 +13,9 @@
     "tw": "桌面群組、專案堆疊、多螢幕版面及程式塢。"
   },
   "description": {
-    "zh": "用分组、文件磁贴和 AI 收纳整理桌面，按 Ctrl+Alt+空格速取文件。可以只整理桌面，也可以启用程序坞或流转栏，按标题查找窗口。公开测试版，建议先在非关键桌面测试。1.0.38 需要 Pulse 1.0.62 或更高版本。",
-    "en": "Organize your desktop with groups, file tiles and AI. Press Ctrl+Alt+Space to find files quickly. Keep the Windows taskbar or enable the Dock or Flow Bar and search windows by title. Public test. Try on a non-critical desktop first. Version 1.0.38 requires Pulse 1.0.62 or later.",
-    "tw": "使用群組、檔案磚和 AI 收納整理桌面，按 Ctrl+Alt+空白鍵快速尋找檔案。可只整理桌面，也可啟用程式塢或流轉欄，依標題搜尋視窗。公開測試版，建議先在非關鍵桌面測試。1.0.38 需要 Pulse 1.0.62 或更新版本。"
+    "zh": "用分组、文件磁贴和 AI 收纳整理桌面，按 Ctrl+Alt+空格速取文件。可以只整理桌面，也可以启用程序坞或流转栏，按标题查找窗口。公开测试版，建议先在非关键桌面测试。1.0.39 需要 Pulse 1.0.62 或更高版本。",
+    "en": "Organize your desktop with groups, file tiles and AI. Press Ctrl+Alt+Space to find files quickly. Keep the Windows taskbar or enable the Dock or Flow Bar and search windows by title. Public test. Try on a non-critical desktop first. Version 1.0.39 requires Pulse 1.0.62 or later.",
+    "tw": "使用群組、檔案磚和 AI 收納整理桌面，按 Ctrl+Alt+空白鍵快速尋找檔案。可只整理桌面，也可啟用程式塢或流轉欄，依標題搜尋視窗。公開測試版，建議先在非關鍵桌面測試。1.0.39 需要 Pulse 1.0.62 或更新版本。"
   },
   "category": "tools",
   "icon": {
@@ -23,8 +23,39 @@
     "color": "#2563EB"
   },
   "license": "MIT",
-  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.38",
+  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.39",
   "versions": [
+    {
+      "version": "1.0.39",
+      "released": "2026-12-27",
+      "minPulse": "1.0.62",
+      "sdkPreview": 3,
+      "manifestSha256": "8c9306bac9a9c3ac687ff0370eba390cbf1286d83a95d21e283c68693dcac31d",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.39/pulse.desktop-1.0.39.pulse-ext",
+        "size": 5419899,
+        "sha256": "b3d82e2a86e3b81bbb1b1d37b3d8188cc411c973347a2a7f69077cbf906b8a73"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.39/pulse.desktop-1.0.39.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "bde708e2e042a0deeef79e019d5ac9a019771e792a7ebe5e659498c5457a7a3f"
+      },
+      "notes": {
+        "zh": "修复程序坞托盘图标可能误用旧程序记录、重复显示的问题，保留同一应用的多个账号入口。更新应用抽屉、右键菜单与深度卸载界面，支持按组核对残留、失败项复查重试。更新后请重启 Pulse。",
+        "tw": "修正程式塢系統匣圖示可能誤用舊程式記錄、重複顯示的問題，保留同一應用程式的多個帳號入口。更新應用程式抽屜、右鍵選單與深度解除安裝介面，可分組核對殘留項目並複查重試失敗項目。更新後請重新啟動 Pulse。",
+        "en": "Fixed stale or duplicate tray icons and preserved separate entries for multiple accounts. Updated the app drawer, context menus and uninstaller. Review leftovers by group and recheck failed items before retrying. Restart Pulse after updating."
+      }
+    },
     {
       "version": "1.0.38",
       "released": "2026-12-26",
@@ -612,37 +643,6 @@
         "zh": "修复 Windows 10 下桌面整理无法开启、严重卡顿及原生桌面图标不隐藏的问题：支持已绑定线程下的次级 DirectComposition 建层与 SwapChain 回退，禁用 Win10 不支持的全屏 HostBackdropBrush 并改用预烘焙模糊壁纸亚克力，优化悬停局部脏区裁剪减少整屏重绘，完善 Win10 桌面图标显隐接管与字体回退。",
         "en": "Fixed Windows 10 Desktop Organizer failing to enable, lagging, and not hiding native desktop icons: added composition-only DirectComposition fallback and SwapChain fallback, disabled unsupported Win10 full-screen HostBackdropBrush in favor of pre-baked blurred wallpaper Acrylic, added per-dirty-rect clip culling and targeted hover invalidation, and improved Win10 desktop icon hiding and font fallback.",
         "tw": "修復 Windows 10 下桌面整理無法開啟、嚴重卡頓及原生桌面圖示不隱藏的問題：支援已綁定執行緒下的次級 DirectComposition 建層與 SwapChain 回退，停用 Win10 不支援的全螢幕 HostBackdropBrush 並改用預烘焙模糊桌布壓克力，最佳化懸停局部髒區裁剪以減少整螢幕重繪，完善 Win10 桌面圖示顯隱接管與字型回退。"
-      }
-    },
-    {
-      "version": "1.0.19",
-      "released": "2026-11-16",
-      "minPulse": "1.0.60",
-      "sdkPreview": 3,
-      "manifestSha256": "0363428fd8591dd0b33ba40fd42f1e6bbbe459636c1ff6f9d918f6ac648319c5",
-      "resources": [
-        "settings.own",
-        "files.readDirectory",
-        "files.watchDirectory",
-        "files.open",
-        "operations.own",
-        "files.transferToDirectory",
-        "files.transferFromDirectory"
-      ],
-      "package": {
-        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.19/pulse.desktop-1.0.19.pulse-ext",
-        "size": 2168528,
-        "sha256": "c00fcc704683642c0a7f286bd977f631f73f0f6f950d04903f16335b76adeff0"
-      },
-      "signature": {
-        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.19/pulse.desktop-1.0.19.pulse-ext.sig.json",
-        "size": 930,
-        "sha256": "ab2e47adb1343b54722872f02e656e8e8d582be96f740a8bd877b9c921b66e91"
-      },
-      "notes": {
-        "zh": "优化桌面原生图标视图接管与恢复机制（按确切 ListView 句柄异步隐藏与恢复，避免改动系统「显示桌面图标」开关，并在崩溃/禁用/退出时自动恢复）；修复隐藏磁贴标题栏后的点击命中与布局高度计算，减少悬停重绘区域。",
-        "en": "Improved native desktop icon view takeover and recovery (asynchronously hiding and restoring the exact owned SysListView32 handle without altering Explorer's Show Desktop Icons toggle); fixed hidden tile title hit-testing and spacing, and reduced hover invalidation area.",
-        "tw": "最佳化桌面原生圖示檢視接管與復原機制（依確切 ListView 控制代碼非同步隱藏與復原，避免更動系統「顯示桌面圖示」開關，並在當機/停用/結束時自動復原）；修復隱藏磚塊標題列後的點擊命中與版面高度計算，減少懸停重繪區域。"
       }
     }
   ]
