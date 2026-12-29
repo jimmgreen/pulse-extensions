@@ -4,20 +4,20 @@
 
 ## 1. 创建第一个工作台插件 · Build a workbench plugin
 
-[下载 SDK 1.0.0](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.0.0/Pulse-NativeSDK-1.0.0-windows-x64.zip) · [SHA-256](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.0.0/Pulse-NativeSDK-1.0.0-windows-x64.zip.sha256) · [兼容性清单](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.0.0/native-sdk-compatibility.json)
+[下载 SDK 1.0.0 · Wave 6](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.0.0-wave6/Pulse-NativeSDK-1.0.0-wave6-windows-x64.zip) · [SHA-256](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.0.0-wave6/Pulse-NativeSDK-1.0.0-wave6-windows-x64.zip.sha256) · [兼容性清单](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.0.0-wave6/native-sdk-compatibility.json)
 
-SDK 1.0.0 使用正式标记 `PULSE_SDK_PREVIEW = 0`。解压后即可编译、打包和运行离线测试。加载插件需要支持这一标记的 Pulse 1.0.65 或更高版本。
+SDK 1.0.0 Wave 6 使用正式标记 `PULSE_SDK_PREVIEW = 0`。解压后即可编译、打包和运行离线测试。加载插件需要支持这一标记的 Pulse 1.0.65 或更高版本。请查询宿主实际提供的服务版本，缺少新接口时回退到旧版或禁用相应功能。
 
 ### 验证下载
 
 将 ZIP 和同名 `.sha256` 文件放在同一目录，在 PowerShell 中执行以下命令。校验成功后进入新解压的目录。
 
 ```powershell
-$zip = "Pulse-NativeSDK-1.0.0-windows-x64.zip"
+$zip = "Pulse-NativeSDK-1.0.0-wave6-windows-x64.zip"
 $expected = (Get-Content -LiteralPath "$zip.sha256" -Raw).Split(' ')[0]
 if ((Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash -ne $expected) { throw "SDK SHA-256 mismatch" }
-Expand-Archive -LiteralPath $zip -DestinationPath PulseSDK-1.0.0
-Set-Location PulseSDK-1.0.0
+Expand-Archive -LiteralPath $zip -DestinationPath PulseSDK-1.0.0-wave6
+Set-Location PulseSDK-1.0.0-wave6
 ```
 
 ### 编译、测试和打包
