@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "id": "com.lkaiiu.pulse.wslfs",
+  "publisher": "668e591095204b165b43a1ccf6d43f8f48fde665fc737683431f76d4f88e6c42",
+  "name": {
+    "zh": "WSL 文件系统",
+    "en": "WSL filesystem",
+    "tw": "WSL 檔案系統"
+  },
+  "summary": {
+    "zh": "把 WSL 发行版挂进 Pulse 侧栏，像本地目录一样浏览、双向复制。",
+    "en": "Mount WSL distributions in Pulse and browse them like local folders, with two-way copy.",
+    "tw": "把 WSL 發行版掛進 Pulse 側欄，像本機目錄一樣瀏覽、雙向複製。"
+  },
+  "description": {
+    "zh": "从注册表读取本机已注册的 WSL 发行版，每个发行版作为一个虚拟文件系统挂载，可在 Pulse 里浏览目录、复制文件到宿主机、也可从宿主机粘贴进去。vhdx 文件带发行版角标，右键可直接进入它所属的发行版；发行版列只在当前文件夹含 WSL 虚拟磁盘时出现，也可在插件设置里关闭。发行版列表是活读的，新装的发行版重启 Pulse 后即可出现。",
+    "en": "Reads the WSL distributions registered on the machine from the registry and mounts each one as a virtual filesystem: browse directories in Pulse, copy files out to Windows, and paste files in. vhdx files carry a distribution badge and a context-menu command that jumps into the owning distribution; the distribution column appears only in folders that hold a distribution's virtual disk, and a settings switch turns it off entirely. The list is read live, so a newly installed distribution shows up after a Pulse restart."
+  },
+  "category": "fileops",
+  "icon": {
+    "glyph": "find",
+    "color": "#0F766E"
+  },
+  "license": "MIT",
+  "source": "https://github.com/lkaiiu/pulse-wslfs",
+  "tags": [
+    "wsl",
+    "linux",
+    "vhdx",
+    "wsl2"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-04",
+      "minPulse": "1.0.62",
+      "sdkPreview": 3,
+      "manifestSha256": "95a40c0ae005f0a1fa03ea8daf3a150062f017cb8c00c3d9190b6ac0a7463169",
+      "resources": [
+        "operations.own",
+        "settings.own",
+        "context.read"
+      ],
+      "package": {
+        "url": "https://github.com/lkaiiu/pulse-wslfs/releases/download/v1.0.1/com.lkaiiu.pulse.wslfs-1.0.1.pulse-ext",
+        "size": 196705,
+        "sha256": "f3b9787d17db903676a112f9a01c262001c810c5ea8b1d5f56967c81dad0db53"
+      },
+      "signature": {
+        "url": "https://github.com/lkaiiu/pulse-wslfs/releases/download/v1.0.1/com.lkaiiu.pulse.wslfs-1.0.1.sig.json",
+        "size": 936,
+        "sha256": "a8ee22436e8db450e6c3fe2d1807e02ccea40f98d19f06ed34f850d2f8c57bc7"
+      },
+      "notes": {
+        "zh": "发行版列只在当前文件夹含 WSL 虚拟磁盘时出现，插件设置里可整体关闭；角标与右键入口不变。",
+        "en": "The distribution column appears only in folders that hold a distribution's virtual disk and can be switched off in the plugin's settings; badge and context command unchanged."
+      }
+    }
+  ]
+}
