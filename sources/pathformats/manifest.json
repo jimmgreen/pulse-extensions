@@ -1,0 +1,50 @@
+{
+  "apiVersion": 1,
+  "id": "pulse.pathformats",
+  "name": "路径格式",
+  "activation": "startup",
+  "resources": [
+    "context.read",
+    "settings.own"
+  ],
+  "contributes": {
+    "commands": [],
+    "icons": [
+      {
+        "id": "link",
+        "viewBox": 48,
+        "layers": [
+          {
+            "path": "M17.4 19.2 L27 9.6 A5.4 5.4 0 0 1 34.8 17.4 L24.6 27.6",
+            "stroke": true,
+            "strokeWidth": 4,
+            "color": "#FFFFFF"
+          },
+          {
+            "path": "M30.6 28.8 L21 38.4 A5.4 5.4 0 0 1 13.2 31.2 L23.4 22.8",
+            "stroke": true,
+            "strokeWidth": 4,
+            "color": "#FFFFFF"
+          }
+        ]
+      }
+    ]
+  },
+  "showcase": {
+    "icon": "link",
+    "iconColor": "#66CCFF",
+    "summary": {
+      "zh": "原作者 SayaGoodBye，由 Pulse 维护并签名。右键复制七种格式的路径或文件名。",
+      "tw": "原作者 SayaGoodBye，由 Pulse 維護並簽章。按右鍵複製七種格式的路徑或檔名。",
+      "en": "Originally by SayaGoodBye. Maintained and signed by Pulse. Copy paths in seven formats from the context menu."
+    },
+    "description": {
+      "zh": "选中文件、文件夹或空白处即可复制，多选时每行一条。各格式的显示、顺序与位置在「设置 › 扩展 › 路径格式」中调整；顺序修改后重启 Pulse 生效。 如已手动安装原版，请先停用原版以避免重复菜单。",
+      "tw": "選取檔案、資料夾或空白處即可複製，多選時每行一條。各格式的顯示、順序與位置在「設定 › 擴充功能 › 路徑格式」中調整；順序修改後重新啟動 Pulse 生效。 若已手動安裝原版，請先停用原版以免選單重複。",
+      "en": "Copy from a file, folder, or the background; multiple selections become one line each. Show, hide, and order the formats under Settings › Extensions › Path formats; restart Pulse after changing the order. Disable the original plugin first to avoid duplicate menus."
+    },
+    "version": "1.0.1",
+    "publisher": "Pulse",
+    "category": "utility"
+  }
+}

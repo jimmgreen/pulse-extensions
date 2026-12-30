@@ -1,0 +1,61 @@
+{
+  "formatVersion": 1,
+  "id": "pulse.pathformats",
+  "publisher": "86f9a10e981d16ac677eb11b9c45e82bf38a7e00c0d3d271e84ef9e0d7a4762b",
+  "name": {
+    "zh": "路径格式",
+    "tw": "路徑格式",
+    "en": "Path formats"
+  },
+  "summary": {
+    "zh": "原作者 SayaGoodBye，由 Pulse 维护并签名。右键复制七种格式的路径或文件名。",
+    "tw": "原作者 SayaGoodBye，由 Pulse 維護並簽章。按右鍵複製七種格式的路徑或檔名。",
+    "en": "Originally by SayaGoodBye. Maintained and signed by Pulse. Copy paths in seven formats from the context menu."
+  },
+  "description": {
+    "zh": "选中文件、文件夹或空白处即可复制，多选时每行一条。各格式的显示、顺序与位置在「设置 › 扩展 › 路径格式」中调整；顺序修改后重启 Pulse 生效。 如已手动安装原版，请先停用原版以避免重复菜单。",
+    "tw": "選取檔案、資料夾或空白處即可複製，多選時每行一條。各格式的顯示、順序與位置在「設定 › 擴充功能 › 路徑格式」中調整；順序修改後重新啟動 Pulse 生效。 若已手動安裝原版，請先停用原版以免選單重複。",
+    "en": "Copy from a file, folder, or the background; multiple selections become one line each. Show, hide, and order the formats under Settings › Extensions › Path formats; restart Pulse after changing the order. Disable the original plugin first to avoid duplicate menus."
+  },
+  "category": "fileops",
+  "icon": {
+    "glyph": "puzzle",
+    "color": "#66CCFF"
+  },
+  "license": "MIT",
+  "source": "https://github.com/jimmgreen/pulse-extensions/tree/main/sources/pathformats",
+  "tags": [
+    "path",
+    "clipboard",
+    "wsl",
+    "git"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-30",
+      "minPulse": "1.0.64",
+      "sdkPreview": 3,
+      "manifestSha256": "b8ab8879c3fb0bb2c448b56e9af0f897fa8c3f316565b03f2b543cedd49b91d9",
+      "resources": [
+        "context.read",
+        "settings.own"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.pathformats-1.0.1/pulse.pathformats-1.0.1.pulse-ext",
+        "size": 154735,
+        "sha256": "4b4dfcb25ba6441e0ea3d7618a05c4f81f181a18e60cec75122eda30b532d65f"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.pathformats-1.0.1/pulse.pathformats-1.0.1.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "6be8cbfc6ba330a39c178a5ce54675d43c960b1dff05821363dd52e041d70a80"
+      },
+      "notes": {
+        "zh": "基于 SayaGoodBye 的 MIT 插件，由 Pulse 使用 1.0.64 SDK 构建，修复旧版宿主加载失败。",
+        "tw": "以 SayaGoodBye 的 MIT 外掛為基礎，由 Pulse 使用 1.0.64 SDK 建置，修正舊版無法載入的問題。",
+        "en": "Pulse build of the MIT plugin by SayaGoodBye. Built with the Pulse 1.0.64 SDK for Preview 3 compatibility."
+      }
+    }
+  ]
+}
