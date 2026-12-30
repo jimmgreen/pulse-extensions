@@ -13,13 +13,13 @@ The Pulse plugin store reads its catalog from this repository. In the updated in
 
 推荐从 Pulse 商店安装，客户端会自动取得签名。原生插件以当前用户权限运行，请确认发布者和所需权限。
 
-## 插件开发 · Native SDK 1.0.0 · Wave 6
+## 插件开发 · Native SDK 1.1.0
 
-**[下载 Windows x64 SDK](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.0.0-wave6/Pulse-NativeSDK-1.0.0-wave6-windows-x64.zip)** · [版本说明](https://github.com/jimmgreen/pulse-extensions/releases/tag/native-sdk-v1.0.0-wave6) · [SHA-256](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.0.0-wave6/Pulse-NativeSDK-1.0.0-wave6-windows-x64.zip.sha256) · [兼容性清单](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.0.0-wave6/native-sdk-compatibility.json)
+**[下载 Windows x64 SDK](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.1.0/Pulse-NativeSDK-1.1.0-windows-x64.zip)** · [版本说明](https://github.com/jimmgreen/pulse-extensions/releases/tag/native-sdk-v1.1.0) · [SHA-256](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.1.0/Pulse-NativeSDK-1.1.0-windows-x64.zip.sha256) · [兼容性清单](https://github.com/jimmgreen/pulse-extensions/releases/download/native-sdk-v1.1.0/native-sdk-compatibility.json)
 
 从 [“我的工作台”示例](CONTRIBUTING.md#sdk-quickstart) 开始，为 Pulse 添加快捷键、右键命令、侧栏入口和可筛选的目录面板。SDK 包含 49 个服务的接口目录、11 个项目模板、8 组示例源码和离线测试工具。
 
-**运行要求**　离线编译和测试无需安装 Pulse。加载原生插件需要支持 SDK 1.0.0 的 Pulse 1.0.65 或更高版本。Wave 6 新增接口请在运行时查询宿主支持的版本与权限。
+**运行要求**　离线编译和测试无需安装 Pulse。加载原生插件需要兼容的 Pulse 1.0.65 或更高版本。请在运行时查询宿主支持的接口版本与权限。
 
 **Developers** · [Build your first workbench plugin](CONTRIBUTING.md#sdk-quickstart). The SDK includes an offline test harness. Running plugins in Pulse requires a compatible host, version 1.0.65 or later.
 
