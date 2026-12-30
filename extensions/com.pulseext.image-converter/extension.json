@@ -1,0 +1,66 @@
+{
+  "formatVersion": 1,
+  "id": "com.pulseext.image-converter",
+  "publisher": "2c24b6bd761f2ef40c6a4e19d517b5a8b764d7f1775fbb858f7d8c9b9d7e2aa0",
+  "name": {
+    "zh": "图片格式转换",
+    "en": "Image Converter",
+    "tw": "圖片格式轉換"
+  },
+  "summary": {
+    "zh": "右键批量转换图片格式，内置 WIC/WebP/SVG/ICO 编解码，按需调用 FFmpeg、现代图像包与相机 RAW 增强包。",
+    "en": "Batch convert images from the context menu with built-in WebP, SVG and ICO codecs, plus FFmpeg and RAW packs on demand.",
+    "tw": "右鍵批次轉換圖片格式，內建 WIC/WebP/SVG/ICO 編解碼，按需呼叫 FFmpeg、現代影像包與相機 RAW 增強包。"
+  },
+  "description": {
+    "zh": "选中 1–4096 张图片，右键「转换图片格式…」批量转换：输出 JPG、PNG、WebP、BMP、TIFF、ICO、GIF，可调质量与 WebP 无损，JPG/BMP 透明区域可填白底或黑底，ICO 支持 16–256px 多尺寸封包；尺寸可保持原样、限制最长边、按百分比缩放或指定宽高居中适配，SVG 直接矢量重渲染。原图可保留、自动重命名或转换后移入回收站，输出目录默认跟随源图也可另选。进度通过 Pulse 任务胶囊显示并可中途取消，所有写入先进同卷私有暂存区再提交，复用宿主的冲突处理与撤销。解码为内置 WIC + libwebp + lunasvg；HEIC/HEIF/AVIF/JXL/EXR/HDR/QOI、相机 RAW 与其余格式按需调用 Pulse 现代图像包、RAW 增强包或 FFmpeg，未安装时给出安装指引。不联网，不上传任何文件。",
+    "en": "Select 1–4096 images and run Convert image format… to batch convert to JPG, PNG, WebP, BMP, TIFF, ICO or GIF, with quality and lossless WebP controls, white or black matte behind transparency for JPG/BMP, and multi-size ICO packing from 16 to 256 px. Sizing can keep the original dimensions, limit the longest edge, scale by percentage or fit a custom width and height, and SVG input is re-rendered as vectors. Originals can be kept, auto-renamed or moved to the recycle bin after conversion, and output goes next to the source unless another folder is picked. Progress shows in a Pulse task capsule and can be cancelled; every write lands in a private same-volume staging area first, reusing the host's conflict handling and undo. Decoding uses built-in WIC, libwebp and lunasvg; HEIC/HEIF/AVIF/JXL/EXR/HDR/QOI, camera RAW and other formats call the Pulse modern image pack, RAW pack or FFmpeg on demand, with install guidance when missing. No network access, no uploads.",
+    "tw": "選取 1–4096 張圖片，右鍵「轉換圖片格式…」批次轉換：輸出 JPG、PNG、WebP、BMP、TIFF、ICO、GIF，可調品質與 WebP 無損，JPG/BMP 透明區域可填白底或黑底，ICO 支援 16–256px 多尺寸封裝；尺寸可保持原樣、限制最長邊、按百分比縮放或指定寬高置中適配，SVG 直接向量重繪。原圖可保留、自動重新命名或轉換後移入資源回收筒，輸出目錄預設跟隨來源圖也可另選。進度透過 Pulse 工作膠囊顯示並可中途取消，所有寫入先進同卷私有暫存區再提交，複用宿主的衝突處理與復原。解碼為內建 WIC + libwebp + lunasvg；HEIC/HEIF/AVIF/JXL/EXR/HDR/QOI、相機 RAW 與其餘格式按需呼叫 Pulse 現代影像包、RAW 增強包或 FFmpeg，未安裝時給出安裝指引。不連網，不上傳任何檔案。"
+  },
+  "category": "tools",
+  "icon": {
+    "glyph": "image",
+    "color": "#0F766E"
+  },
+  "license": "Apache-2.0 (plugin); BSD-3-Clause (libwebp); MIT (lunasvg)",
+  "source": "https://github.com/LLLEIHH/pulse-extensions/blob/main/extensions/com.pulseext.image-converter/BUILD.md",
+  "tags": [
+    "image",
+    "convert",
+    "webp",
+    "svg",
+    "ico",
+    "heic",
+    "raw",
+    "ffmpeg"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-03",
+      "minPulse": "1.0.61",
+      "sdkPreview": 3,
+      "manifestSha256": "3db31191e493e919e1db3f2faf946fd03640144020a9c71799a742263308240b",
+      "resources": [
+        "context.read",
+        "operations.own",
+        "settings.own"
+      ],
+      "package": {
+        "url": "https://github.com/LLLEIHH/pulse-extensions/releases/download/com.pulseext.image-converter-1.0.0/com.pulseext.image-converter.pulse-ext",
+        "size": 573365,
+        "sha256": "061bec30dd0a26d99d98edd15108ec835c8a8f053f636d9a80db369f515c92d9"
+      },
+      "signature": {
+        "url": "https://github.com/LLLEIHH/pulse-extensions/releases/download/com.pulseext.image-converter-1.0.0/com.pulseext.image-converter.pulse-ext.sig.json",
+        "size": 680,
+        "sha256": "72c9fe8717838a59f707476ef7040c64ec4a25dd8d92b7dfe5875560100ee6c0"
+      },
+      "notes": {
+        "zh": "首个版本：批量格式转换、质量与尺寸调整、ICO 多尺寸封包、原生撤销与暂存写入。",
+        "en": "First release: batch format conversion, quality and resize controls, multi-size ICO packing, native staging and undo.",
+        "tw": "首個版本：批次格式轉換、品質與尺寸調整、ICO 多尺寸封裝、原生復原與暫存寫入。"
+      }
+    }
+  ]
+}
