@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "id": "com.sayagoodbye.pathformats",
+  "publisher": "d6b9e1e6996acc58b842ca22ecb55c25b3f7814e3e157d0c541b86303b835458",
+  "name": {
+    "zh": "路径格式",
+    "tw": "路徑格式",
+    "en": "Path formats"
+  },
+  "summary": {
+    "zh": "以正斜杠、双反斜杠、带引号、Git Bash、WSL、Windows 原样或纯文件名复制路径。",
+    "tw": "以正斜線、雙反斜線、含引號、Git Bash、WSL、Windows 原樣或純檔名複製路徑。",
+    "en": "Copy paths as forward slashes, escaped backslashes, quoted, Git Bash, WSL, Windows native, or just the file name."
+  },
+  "description": {
+    "zh": "选中文件、文件夹或空白处即可复制，多选时每行一条。各格式的显示、顺序与位置在「设置 › 扩展 › 路径格式」中调整；顺序修改后重启 Pulse 生效。",
+    "tw": "選取檔案、資料夾或空白處即可複製，多選時每行一條。各格式的顯示、順序與位置在「設定 › 擴充功能 › 路徑格式」中調整；順序修改後重新啟動 Pulse 生效。",
+    "en": "Copy from a file, folder, or the background; multiple selections become one line each. Show, hide, and order the formats under Settings › Extensions › Path formats; restart Pulse after changing the order."
+  },
+  "category": "fileops",
+  "icon": {
+    "glyph": "puzzle",
+    "color": "#66CCFF"
+  },
+  "license": "MIT",
+  "source": "https://github.com/SayaGoodBye/pulse-pathformats",
+  "tags": [
+    "path",
+    "clipboard",
+    "separator"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "minPulse": "1.0.64",
+      "sdkPreview": 3,
+      "manifestSha256": "5305c409a7f45457fe6c52886028bd3f9c56a15e29ff19c375dd5bd11965e9b7",
+      "resources": [
+        "context.read",
+        "settings.own"
+      ],
+      "package": {
+        "url": "https://github.com/SayaGoodBye/pulse-pathformats/releases/download/v1.0.0/com.sayagoodbye.pathformats-1.0.0.pulse-ext",
+        "size": 154599,
+        "sha256": "04238418b8de26826d56b6cf0993b65ad252429be9b7fb307673ce44f4c1f8e6"
+      },
+      "signature": {
+        "url": "https://github.com/SayaGoodBye/pulse-pathformats/releases/download/v1.0.0/com.sayagoodbye.pathformats-1.0.0.sig.json",
+        "size": 936,
+        "sha256": "1543cd1cc3d2e29dd3574f81b45931c20da2718f8459ba88ea3bcece3b4a07e5"
+      },
+      "notes": {
+        "zh": "首个版本",
+        "tw": "首個版本",
+        "en": "First release"
+      }
+    }
+  ]
+}
